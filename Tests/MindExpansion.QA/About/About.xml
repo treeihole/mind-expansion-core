@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>意识拓展 M1 隔离验证</name>
+  <author>XP Project</author>
+  <packageId>xp.mindexpansion.qa</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>xp.mindexpansion.core</packageId>
+      <displayName>意识拓展</displayName>
+      <downloadUrl>https://ludeon.com/forums/</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>rim.job.world</li>
+    <li>xp.mindexpansion.core</li>
+  </loadAfter>
+</ModMetaData>

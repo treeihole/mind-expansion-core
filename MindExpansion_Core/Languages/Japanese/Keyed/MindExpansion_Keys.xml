@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ME_Tab_Label>心智</ME_Tab_Label>
+  <ME_UI_TabTitle>{0} · 心智</ME_UI_TabTitle>
+  <ME_UI_MoodLine>総心情：{0}　{1}%</ME_UI_MoodLine>
+  <ME_UI_NoMood>現在の心情は取得できません</ME_UI_NoMood>
+  <ME_UI_ShameMoodLine>{0}　{1}</ME_UI_ShameMoodLine>
+  <ME_UI_AxesTitle>三軸</ME_UI_AxesTitle>
+  <ME_UI_Thresholds>しきい値：{0}</ME_UI_Thresholds>
+  <ME_UI_Stage>段階：{0}</ME_UI_Stage>
+  <ME_UI_SoothingActive>穏やかな安撫が持続中</ME_UI_SoothingActive>
+  <ME_UI_SoothingInactive>持続中の安撫なし</ME_UI_SoothingInactive>
+  <ME_UI_ThoughtsTitle>現在の心情と思考</ME_UI_ThoughtsTitle>
+  <ME_UI_NoThoughts>有効な心情変化なし</ME_UI_NoThoughts>
+  <ME_UI_LogsTitle>最近のログ</ME_UI_LogsTitle>
+  <ME_UI_NoLogs>ログなし</ME_UI_NoLogs>
+  <ME_UI_Yes>はい</ME_UI_Yes>
+  <ME_UI_No>いいえ</ME_UI_No>
+  <ME_Axis_Shame>羞恥</ME_Axis_Shame>
+  <ME_Axis_Corruption>堕落</ME_Axis_Corruption>
+  <ME_Axis_Brainwashing>洗脳</ME_Axis_Brainwashing>
+  <ME_Stage_Resistant>抵抗</ME_Stage_Resistant>
+  <ME_Stage_Wavering>動揺</ME_Stage_Wavering>
+  <ME_Stage_Reckless>放縦</ME_Stage_Reckless>
+  <ME_Stage_Indulgent>耽溺</ME_Stage_Indulgent>
+  <ME_Temperament_StoicNeat>冷静・几帳面</ME_Temperament_StoicNeat>
+  <ME_Temperament_IronWill>鉄の意志</ME_Temperament_IronWill>
+  <ME_Temperament_Exhausted>疲弊</ME_Temperament_Exhausted>
+  <ME_Temperament_Default>平常</ME_Temperament_Default>
+  <ME_Thought_Shame_N1>羞恥・かすか</ME_Thought_Shame_N1>
+  <ME_Thought_Shame_N2>羞恥・重い</ME_Thought_Shame_N2>
+  <ME_Thought_Shame_N3>羞恥・苦悶</ME_Thought_Shame_N3>
+  <ME_Thought_Shame_P1>羞恥・秘かな高揚</ME_Thought_Shame_P1>
+  <ME_Thought_Shame_P2>羞恥・放縦の快感</ME_Thought_Shame_P2>
+  <ME_Thought_Shame_P3>羞恥・深い耽溺</ME_Thought_Shame_P3>
+  <ME_Thought_Soothing>穏やかな安撫</ME_Thought_Soothing>
+  <ME_Hediff_GentleSoothing>穏やかな安撫</ME_Hediff_GentleSoothing>
+  <ME_Hediff_GentleSoothing_Desc>軽い鎮痛と前向きな気分をもたらし、一時的に不安を和らげます。効果は自然に消えます。</ME_Hediff_GentleSoothing_Desc>
+  <ME_Settings_Category>Mind Expansion</ME_Settings_Category>
+  <ME_Settings_ShameDecayPerHour>羞恥の減衰（ゲーム内1時間あたり）</ME_Settings_ShameDecayPerHour>
+  <ME_Settings_CorruptionDecayPerDay>堕落の減衰（ゲーム内1日あたり）</ME_Settings_CorruptionDecayPerDay>
+  <ME_Settings_BrainwashingDecayPerDay>洗脳の減衰（ゲーム内1日あたり）</ME_Settings_BrainwashingDecayPerDay>
+  <ME_Settings_EnableRjwBridge>RJWブリッジを有効にする</ME_Settings_EnableRjwBridge>
+  <ME_Settings_RjwStatus_NotLoaded>RJW状態：RimJobWorld（任意導入）は検出されませんでした。コアおよび拡張モジュールは単独で動作しており、RJWブリッジは無効です。</ME_Settings_RjwStatus_NotLoaded>
+  <ME_Settings_RjwStatus_Incompatible>RJW状態：RimJobWorldを検出しましたが、このバージョンとは互換性がないため、RJWブリッジは自動的に無効化されました。</ME_Settings_RjwStatus_Incompatible>
+  <ME_Settings_RjwStatus_Active>RJW状態：RimJobWorldを検出し、RJWブリッジが有効になっています。</ME_Settings_RjwStatus_Active>
+  <ME_Settings_RjwStatus_Disabled>RJW状態：RimJobWorldを検出しましたが、設定によりRJWブリッジは無効になっています。</ME_Settings_RjwStatus_Disabled>
+  <ME_DebugCategory>ME_ 意識拡張</ME_DebugCategory>
+  <ME_Debug_WindowTitle>意識拡張・デバッグ</ME_Debug_WindowTitle>
+  <ME_Debug_OpenWindow>デバッグウィンドウを開く</ME_Debug_OpenWindow>
+  <ME_Debug_OpenTab>心智タブを開く</ME_Debug_OpenTab>
+  <ME_Debug_SelectPawn>対象となる入植者を先に選択してください</ME_Debug_SelectPawn>
+  <ME_Debug_NotEligible>このポーンは条件を満たす成人人間型ではありません</ME_Debug_NotEligible>
+  <ME_Debug_NoPawn>利用可能なポーンがいません</ME_Debug_NoPawn>
+  <ME_Debug_Pawn>ポーン：{0}</ME_Debug_Pawn>
+  <ME_Debug_Temperament>気質：{0}</ME_Debug_Temperament>
+  <ME_Debug_ZeroAxes>三軸をリセット</ME_Debug_ZeroAxes>
+  <ME_Debug_Set54>堕落 54</ME_Debug_Set54>
+  <ME_Debug_Set55>堕落 55</ME_Debug_Set55>
+  <ME_Debug_DisableLucid>手動清明傍観をオフ</ME_Debug_DisableLucid>
+  <ME_Debug_EnableLucid>手動清明傍観をオン</ME_Debug_EnableLucid>
+  <ME_Debug_Soothing>穏やかな安撫</ME_Debug_Soothing>
+  <ME_Debug_Diagnostics>診断</ME_Debug_Diagnostics>
+  <ME_Debug_Consciousness>意識：{0}</ME_Debug_Consciousness>
+  <ME_Debug_Moving>移動：{0}</ME_Debug_Moving>
+  <ME_Debug_Downed>ダウン中：{0}</ME_Debug_Downed>
+  <ME_Debug_Awake>覚醒可能：{0}</ME_Debug_Awake>
+  <ME_Debug_CanMove>移動可能：{0}</ME_Debug_CanMove>
+  <ME_Debug_Dead>死亡：{0}</ME_Debug_Dead>
+  <ME_Debug_MentalState>精神状態：{0}</ME_Debug_MentalState>
+  <ME_Debug_ManualLucid>手動傍観：{0}</ME_Debug_ManualLucid>
+  <ME_Debug_Lucid>有効な傍観：{0}</ME_Debug_Lucid>
+  <ME_Debug_ActionRestricted>自律行動制限：{0}</ME_Debug_ActionRestricted>
+  <ME_Debug_Mood>心情：{0}</ME_Debug_Mood>
+  <ME_Debug_Stage>堕落段階：{0}</ME_Debug_Stage>
+  <ME_Debug_Logs>直近10件のログ</ME_Debug_Logs>
+  <ME_Debug_NoLogs>ログなし</ME_Debug_NoLogs>
+  <ME_Log_ShameChanged>羞恥：{0} → {1}</ME_Log_ShameChanged>
+  <ME_Log_CorruptionChanged>堕落：{0} → {1}</ME_Log_CorruptionChanged>
+  <ME_Log_BrainwashingChanged>洗脳：{0} → {1}</ME_Log_BrainwashingChanged>
+  <ME_Log_LucidOn>手動傍観：オン</ME_Log_LucidOn>
+  <ME_Log_LucidOff>手動傍観：オフ</ME_Log_LucidOff>
+  <ME_Log_SymptomFeedback>{0}（{1}）への心理反応；直前の受容段階：{2}；過去の接触：{3}回；{4} {5}、{6} {7}。</ME_Log_SymptomFeedback>
+  <ME_Log_Soothing>穏やかな安撫：{0}ゲーム時間</ME_Log_Soothing>
+  <ME_Log_Reset>三軸をゼロにリセットしました</ME_Log_Reset>
+  <ME_Log_EventError>イベント {0} の処理に失敗：{1}: {2}</ME_Log_EventError>
+  <ME_Log_ProviderFailed>プロバイダ {0} の実行に失敗：{1}: {2}</ME_Log_ProviderFailed>
+  <ME_Log_BootstrapFailed>初期化 {0} に失敗：{1}: {2}</ME_Log_BootstrapFailed>
+  <ME_Log_LucidFieldMissing>フィールド {0} を読み取れないため、清明傍観の制限をスキップしました。</ME_Log_LucidFieldMissing>
+  <ME_Log_SymptomFailed>症状ソース {0} の読み取りに失敗：{1}: {2}</ME_Log_SymptomFailed>
+  <ME_SymptomFeedback_First>初回接触</ME_SymptomFeedback_First>
+  <ME_SymptomFeedback_Repeat>再接触</ME_SymptomFeedback_Repeat>
+  <ME_SymptomFeedback_Stage>段階進行</ME_SymptomFeedback_Stage>
+  <ME_Mono_StoicNeat1>かすかに眉をひそめて深く息を吸い、乱れた鼓動を無理やり元の拍子へ戻す。</ME_Mono_StoicNeat1>
+  <ME_Mono_StoicNeat2>誰かの視線に気づくと指先がわずかに震えるが、もう慌てて隠そうとはしなくなった。</ME_Mono_StoicNeat2>
+  <ME_Mono_StoicNeat3>完璧な落ち着きを装い続けるのも面倒になった。呼吸の乱れに任せると、かえって息が楽になる。</ME_Mono_StoicNeat3>
+  <ME_Mono_StoicNeat4>心の奥の最後のこわばりまで溶け、視線が降り注ぐままにしていると、奇妙な静けさがある。</ME_Mono_StoicNeat4>
+  <ME_Mono_IronWill1>肩も背中もこわばって胸が苦しいが、指先ひとつ震わせまいと歯を食いしばって堪えている。</ME_Mono_IronWill1>
+  <ME_Mono_IronWill2>あちこちからの視線の中で深く息を吸い、突っ張っている自分がふと滑稽に思えた。</ME_Mono_IronWill2>
+  <ME_Mono_IronWill3>好きなだけ見ればいい。握りしめた拳をほどき長く息を吐くと、眉間のしわまで緩んだ。</ME_Mono_IronWill3>
+  <ME_Mono_IronWill4>意地を張る殻をすっかり脱ぎ捨てて視線を受け止めると、以前よりずっと心が据わる。</ME_Mono_IronWill4>
+  <ME_Mono_Exhausted1>見つめられるだけで思わず眉をひそめてしまう。平気なふりをするだけで精根尽きそうだ。</ME_Mono_Exhausted1>
+  <ME_Mono_Exhausted2>耳まで熱くなろうが構わない。まぶたを伏せて息を抜き、もう視線を避ける気力も残っていない。</ME_Mono_Exhausted2>
+  <ME_Mono_Exhausted3>隠れるほどくたびれる。体の力がふっと抜けるままにして、誰がどう見ようと勝手にさせよう。</ME_Mono_Exhausted3>
+  <ME_Mono_Exhausted4>眉間の力がすっかり抜け、何も構えずぼんやり見られていると、まるで休日のように気楽だ。</ME_Mono_Exhausted4>
+  <ME_Mono_Default1>視線が落ちた瞬間、うなじにざわっと鳥肌が立ち、息まで詰まってしまう。</ME_Mono_Default1>
+  <ME_Mono_Default2>指先はまだ無意識にかすかに震えるけれど、どこかへ逃げ隠れたい衝動はずいぶん薄れた。</ME_Mono_Default2>
+  <ME_Mono_Default3>思い切って深呼吸をし、床へ逃げていた視線を上げる。熱を帯びたざわめきがゆっくり広がっていく。</ME_Mono_Default3>
+  <ME_Mono_Default4>他人の思惑を勘ぐるのはもうやめた。力を抜いて視線を受け止めていると、かえって晴れ晴れとする。</ME_Mono_Default4>
+  <ME_Mono_Observer_StoicNeat1>光と影が一寸ずれた。心の中で秒針を数え、時間を揃える。</ME_Mono_Observer_StoicNeat1>
+  <ME_Mono_Observer_StoicNeat2>足音が隣で止まり、視線が落ちてきた。数えていた拍が一拍ずれる。</ME_Mono_Observer_StoicNeat2>
+  <ME_Mono_Observer_StoicNeat3>時間が流れてもいい。光の斑が傾いても、もう心の中で直しはしない。</ME_Mono_Observer_StoicNeat3>
+  <ME_Mono_Observer_StoicNeat4>視線が通り過ぎるに任せ、数えるのもやめた。静止さえ整然としている。</ME_Mono_Observer_StoicNeat4>
+  <ME_Mono_Observer_IronWill1>誰かが見ている。一秒ずつ刻みながら、心の中でも決して屈しない。</ME_Mono_Observer_IronWill1>
+  <ME_Mono_Observer_IronWill2>足音が遠ざかり、また近づいて光が向きを変えた。意地を張り続けるのも余計に思える。</ME_Mono_Observer_IronWill2>
+  <ME_Mono_Observer_IronWill3>見たいなら見ればいい。数えるのをやめ、その視線が留まるままにする。</ME_Mono_Observer_IronWill3>
+  <ME_Mono_Observer_IronWill4>静寂に抗うのをやめて光影が流れるに任せると、かえって心の底が据わってくる。</ME_Mono_Observer_IronWill4>
+  <ME_Mono_Observer_Exhausted1>また足音だ。頭の中で視線を相手にするのさえ面倒になってきた。</ME_Mono_Observer_Exhausted1>
+  <ME_Mono_Observer_Exhausted2>光が少し暗くなった。途中で数を忘れてしまったけれど、それでも構わない。</ME_Mono_Observer_Exhausted2>
+  <ME_Mono_Observer_Exhausted3>どれだけ見つめられてもいい。どうせ返事はいらない、ただ時間の音だけを聞いている。</ME_Mono_Observer_Exhausted3>
+  <ME_Mono_Observer_Exhausted4>足音が潮のように引き、光影がゆっくり移ろう。こうして休めるのも悪くない。</ME_Mono_Observer_Exhausted4>
+  <ME_Mono_Observer_Default1>誰かが通り過ぎた。早く足音が遠ざかってくれと願いながら、心の中で数を数える。</ME_Mono_Observer_Default1>
+  <ME_Mono_Observer_Default2>視線がずいぶん長く留まり、光影がゆっくり伸びていく。不思議と焦りはない。</ME_Mono_Observer_Default2>
+  <ME_Mono_Observer_Default3>どれほど経ったかもわからないなら、いっそ頭を空にして眺められるままでいよう。</ME_Mono_Observer_Default3>
+  <ME_Mono_Observer_Default4>遠くの足音を聞きながら、光影が少しずつ動くのを感じている。心は水のように静かだ。</ME_Mono_Observer_Default4>
+  <ME_Mono_Idle_StoicNeat>呼吸は整い、思考も明晰だ。すべて把握できている。</ME_Mono_Idle_StoicNeat>
+  <ME_Mono_Idle_IronWill>心は静まり返っている。周囲がどれほど騒がしくても揺らぎはしない。</ME_Mono_Idle_IronWill>
+  <ME_Mono_Idle_Exhausted>頭が空っぽだ。何もない今のうちに、ひと息ついて休んでおこう。</ME_Mono_Idle_Exhausted>
+  <ME_Mono_Idle_Default>心は穏やかで、体のどこにも変わった様子はない。</ME_Mono_Idle_Default>
+  <ME_Thought_Mem_Flustered>気まずい動揺</ME_Thought_Mem_Flustered>
+  <ME_Thought_Mem_Flustered_Desc>さっきの近さに胸が詰まり、周りの視線がまだ貼りついている気がする。一時的な動揺で、じきに収まる。</ME_Thought_Mem_Flustered_Desc>
+  <ME_Thought_Mem_SecretThrill>秘かな高鳴り</ME_Thought_Mem_SecretThrill>
+  <ME_Thought_Mem_SecretThrill_Desc>黙認された一線が胸の奥で熱を帯び、羞恥に言いようのない期待が混ざる。しばらくすれば薄れていく。</ME_Thought_Mem_SecretThrill_Desc>
+  <ME_Thought_Mem_GuidedCalm>穏やかな従順</ME_Thought_Mem_GuidedCalm>
+  <ME_Thought_Mem_GuidedCalm_Desc>慣れた暗示がざわつきを鎮めてくれる。教えられた通りにすれば安心できる。この落ち着きは長くは続かない。</ME_Thought_Mem_GuidedCalm_Desc>
+  <ME_Thought_Mem_ExposedAftermath_0>見られた後の余韻</ME_Thought_Mem_ExposedAftermath_0>
+  <ME_Thought_Mem_ExposedAftermath_0_Desc>人目に晒された感覚がまだ肌に残り、顔が熱くて今すぐ隠れたい。この動揺もやがて引いていく。</ME_Thought_Mem_ExposedAftermath_0_Desc>
+  <ME_Thought_Mem_ExposedAftermath_1>見透かされた高揚</ME_Thought_Mem_ExposedAftermath_1>
+  <ME_Thought_Mem_ExposedAftermath_1_Desc>すでに見られてしまったのなら、羞恥は抑えきれない昂ぶりへと燃え上がる。このざわつきはすぐ静まる。</ME_Thought_Mem_ExposedAftermath_1_Desc>
+  <ME_Thought_Mem_ExposedAftermath_2>視線の下の安堵</ME_Thought_Mem_ExposedAftermath_2>
+  <ME_Thought_Mem_ExposedAftermath_2_Desc>見られていてももう慌てない。慣れた暗示に従っていれば心が安定する。この安堵は一時的なものだ。</ME_Thought_Mem_ExposedAftermath_2_Desc>
+  <ME_Thought_Mem_Afterglow>温かな余韻</ME_Thought_Mem_Afterglow>
+  <ME_Thought_Mem_Afterglow_Desc>気負わない親密さがほのかな温もりを残している。日常に紛れてじきに薄れていくだろう。</ME_Thought_Mem_Afterglow_Desc>
+  <ME_Experience_Kind_SoloIntimate>ひとりの親密</ME_Experience_Kind_SoloIntimate>
+  <ME_Experience_Kind_ConsensualPartner>パートナーとの親密</ME_Experience_Kind_ConsensualPartner>
+  <ME_Experience_Kind_PublicExposure>人前での露出経験</ME_Experience_Kind_PublicExposure>
+  <ME_Experience_Kind_GuidedCognitive>認知洗脳</ME_Experience_Kind_GuidedCognitive>
+  <ME_Experience_Kind_ExternalStructured>外部経験</ME_Experience_Kind_ExternalStructured>
+  <ME_Reason_RjwSolo>ひとりで過ごした時間</ME_Reason_RjwSolo>
+  <ME_Reason_RjwPartner>パートナーと過ごした時間</ME_Reason_RjwPartner>
+  <ME_Log_Experience>経験：{0}；羞恥 {1}、堕落 {2}、洗脳 {3}。</ME_Log_Experience>
+  <ME_Log_RjwHookMissing>RJWフック対象が見つかりません：{0}</ME_Log_RjwHookMissing>
+  <ME_Log_RjwHookFailed>RJWフック {0} の適用に失敗：{1}: {2}</ME_Log_RjwHookFailed>
+  <ME_Log_RjwBridgeFailed>RJW経験ブリッジに失敗：{0}: {1}</ME_Log_RjwBridgeFailed>
+  <ME_UI_MemoriesTitle>最近の記憶による思考</ME_UI_MemoriesTitle>
+  <ME_UI_NoMemories>最近の経験による一時的な思考なし</ME_UI_NoMemories>
+  <ME_UI_MemoryLine>{0}　{1}　残り {2} 日</ME_UI_MemoryLine>
+  <ME_UI_GuideState>洗脳状態：{0}</ME_UI_GuideState>
+  <ME_UI_GuideContacts>洗脳関係者 {0} 人</ME_UI_GuideContacts>
+  <ME_UI_WitnessContacts>最近の目撃者 {0} 人</ME_UI_WitnessContacts>
+  <ME_UI_ExperienceCount>記録された経験 {0} 回</ME_UI_ExperienceCount>
+  <ME_Guidance_None>未洗脳</ME_Guidance_None>
+  <ME_Guidance_Emerging>初期洗脳</ME_Guidance_Emerging>
+  <ME_Guidance_Established>洗脳成立</ME_Guidance_Established>
+  <ME_Guidance_Deep>深度洗脳</ME_Guidance_Deep>
+</LanguageData>

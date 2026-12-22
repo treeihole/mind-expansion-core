@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ME_ShameMood.stages.0.description>25 ≤ 羞耻 &lt; 50 · 堕落 &lt; 55</ME_ShameMood.stages.0.description>
+  <ME_ShameMood.stages.1.description>50 ≤ 羞耻 &lt; 75 · 堕落 &lt; 55</ME_ShameMood.stages.1.description>
+  <ME_ShameMood.stages.2.description>羞耻 ≥ 75 · 堕落 &lt; 55</ME_ShameMood.stages.2.description>
+  <ME_ShameMood.stages.3.description>25 ≤ 羞耻 &lt; 50 · 堕落 ≥ 55</ME_ShameMood.stages.3.description>
+  <ME_ShameMood.stages.4.description>50 ≤ 羞耻 &lt; 75 · 堕落 ≥ 55</ME_ShameMood.stages.4.description>
+  <ME_ShameMood.stages.5.description>羞耻 ≥ 75 · 堕落 ≥ 55</ME_ShameMood.stages.5.description>
+  <ME_SoothingMood.stages.0.description>轻度镇痛、正面心情，并暂时缓解焦虑。效果会自行消退。</ME_SoothingMood.stages.0.description>
+</LanguageData>

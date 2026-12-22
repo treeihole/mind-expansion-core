@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ME_Tab_Label>心智</ME_Tab_Label>
+  <ME_UI_TabTitle>{0} · 心智</ME_UI_TabTitle>
+  <ME_UI_MoodLine>总心情：{0}　{1}%</ME_UI_MoodLine>
+  <ME_UI_NoMood>当前状态不可用</ME_UI_NoMood>
+  <ME_UI_ShameMoodLine>{0}　{1}</ME_UI_ShameMoodLine>
+  <ME_UI_AxesTitle>三轴</ME_UI_AxesTitle>
+  <ME_UI_Thresholds>阈值：{0}</ME_UI_Thresholds>
+  <ME_UI_Stage>阶段：{0}</ME_UI_Stage>
+  <ME_UI_SoothingActive>持续安抚中</ME_UI_SoothingActive>
+  <ME_UI_SoothingInactive>未持续安抚</ME_UI_SoothingInactive>
+  <ME_UI_ThoughtsTitle>当前心情与想法</ME_UI_ThoughtsTitle>
+  <ME_UI_NoThoughts>暂无心情变化</ME_UI_NoThoughts>
+  <ME_UI_LogsTitle>最近日志</ME_UI_LogsTitle>
+  <ME_UI_NoLogs>暂无日志</ME_UI_NoLogs>
+  <ME_UI_Yes>是</ME_UI_Yes>
+  <ME_UI_No>否</ME_UI_No>
+  <ME_Axis_Shame>羞耻</ME_Axis_Shame>
+  <ME_Axis_Corruption>堕落</ME_Axis_Corruption>
+  <ME_Axis_Brainwashing>洗脑</ME_Axis_Brainwashing>
+  <ME_Stage_Resistant>抗拒</ME_Stage_Resistant>
+  <ME_Stage_Wavering>动摇</ME_Stage_Wavering>
+  <ME_Stage_Reckless>放纵</ME_Stage_Reckless>
+  <ME_Stage_Indulgent>沉溺</ME_Stage_Indulgent>
+  <ME_Temperament_StoicNeat>冷静整洁</ME_Temperament_StoicNeat>
+  <ME_Temperament_IronWill>钢铁意志</ME_Temperament_IronWill>
+  <ME_Temperament_Exhausted>疲惫</ME_Temperament_Exhausted>
+  <ME_Temperament_Default>寻常</ME_Temperament_Default>
+  <ME_Thought_Shame_N1>羞耻 · 轻微</ME_Thought_Shame_N1>
+  <ME_Thought_Shame_N2>羞耻 · 沉重</ME_Thought_Shame_N2>
+  <ME_Thought_Shame_N3>羞耻 · 煎熬</ME_Thought_Shame_N3>
+  <ME_Thought_Shame_P1>羞耻 · 隐秘快意</ME_Thought_Shame_P1>
+  <ME_Thought_Shame_P2>羞耻 · 放纵快感</ME_Thought_Shame_P2>
+  <ME_Thought_Shame_P3>羞耻 · 沉溺</ME_Thought_Shame_P3>
+  <ME_Thought_Soothing>温和安抚</ME_Thought_Soothing>
+  <ME_Hediff_GentleSoothing>温和安抚</ME_Hediff_GentleSoothing>
+  <ME_Hediff_GentleSoothing_Desc>轻度镇痛、带来正面心情，并暂时缓解焦虑。效果会自行消退。</ME_Hediff_GentleSoothing_Desc>
+  <ME_Settings_Category>意识拓展</ME_Settings_Category>
+  <ME_Settings_ShameDecayPerHour>羞耻衰减（每游戏小时）</ME_Settings_ShameDecayPerHour>
+  <ME_Settings_CorruptionDecayPerDay>堕落衰减（每游戏日）</ME_Settings_CorruptionDecayPerDay>
+  <ME_Settings_BrainwashingDecayPerDay>洗脑衰减（每游戏日）</ME_Settings_BrainwashingDecayPerDay>
+  <ME_Settings_EnableRjwBridge>启用 RJW 桥接</ME_Settings_EnableRjwBridge>
+  <ME_Settings_RjwStatus_NotLoaded>RJW 状态：未检测到 RimJobWorld（可选前置）。核心与扩展模块正在独立运行，RJW 桥接未启用。</ME_Settings_RjwStatus_NotLoaded>
+  <ME_Settings_RjwStatus_Incompatible>RJW 状态：已检测到 RimJobWorld，但当前版本不兼容，RJW 桥接已自动停用。</ME_Settings_RjwStatus_Incompatible>
+  <ME_Settings_RjwStatus_Active>RJW 状态：已检测到 RimJobWorld，RJW 桥接已启用。</ME_Settings_RjwStatus_Active>
+  <ME_Settings_RjwStatus_Disabled>RJW 状态：已检测到 RimJobWorld，但已在设置中关闭 RJW 桥接。</ME_Settings_RjwStatus_Disabled>
+  <ME_DebugCategory>ME_ 意识拓展</ME_DebugCategory>
+  <ME_Debug_WindowTitle>意识拓展 · 调试</ME_Debug_WindowTitle>
+  <ME_Debug_OpenWindow>打开调试窗口</ME_Debug_OpenWindow>
+  <ME_Debug_OpenTab>打开心智页签</ME_Debug_OpenTab>
+  <ME_Debug_SelectPawn>请先选择一名符合条件的角色</ME_Debug_SelectPawn>
+  <ME_Debug_NotEligible>该角色不是符合条件的人类成年角色</ME_Debug_NotEligible>
+  <ME_Debug_NoPawn>没有可用的角色</ME_Debug_NoPawn>
+  <ME_Debug_Pawn>角色：{0}</ME_Debug_Pawn>
+  <ME_Debug_Temperament>气质：{0}</ME_Debug_Temperament>
+  <ME_Debug_ZeroAxes>三轴清零</ME_Debug_ZeroAxes>
+  <ME_Debug_Set54>堕落 54</ME_Debug_Set54>
+  <ME_Debug_Set55>堕落 55</ME_Debug_Set55>
+  <ME_Debug_DisableLucid>关闭手动旁观</ME_Debug_DisableLucid>
+  <ME_Debug_EnableLucid>开启手动旁观</ME_Debug_EnableLucid>
+  <ME_Debug_Soothing>温和安抚</ME_Debug_Soothing>
+  <ME_Debug_Diagnostics>诊断</ME_Debug_Diagnostics>
+  <ME_Debug_Consciousness>意识：{0}</ME_Debug_Consciousness>
+  <ME_Debug_Moving>移动：{0}</ME_Debug_Moving>
+  <ME_Debug_Downed>是否倒地：{0}</ME_Debug_Downed>
+  <ME_Debug_Awake>可保持清醒：{0}</ME_Debug_Awake>
+  <ME_Debug_CanMove>可移动：{0}</ME_Debug_CanMove>
+  <ME_Debug_Dead>死亡：{0}</ME_Debug_Dead>
+  <ME_Debug_MentalState>精神状态：{0}</ME_Debug_MentalState>
+  <ME_Debug_ManualLucid>手动旁观：{0}</ME_Debug_ManualLucid>
+  <ME_Debug_Lucid>有效旁观：{0}</ME_Debug_Lucid>
+  <ME_Debug_ActionRestricted>自主行动限制：{0}</ME_Debug_ActionRestricted>
+  <ME_Debug_Mood>心情：{0}</ME_Debug_Mood>
+  <ME_Debug_Stage>堕落阶段：{0}</ME_Debug_Stage>
+  <ME_Debug_Logs>最近 10 条日志</ME_Debug_Logs>
+  <ME_Debug_NoLogs>暂无日志</ME_Debug_NoLogs>
+  <ME_Log_ShameChanged>羞耻：{0} → {1}</ME_Log_ShameChanged>
+  <ME_Log_CorruptionChanged>堕落：{0} → {1}</ME_Log_CorruptionChanged>
+  <ME_Log_BrainwashingChanged>洗脑：{0} → {1}</ME_Log_BrainwashingChanged>
+  <ME_Log_LucidOn>手动旁观：开启</ME_Log_LucidOn>
+  <ME_Log_LucidOff>手动旁观：关闭</ME_Log_LucidOff>
+  <ME_Log_SymptomFeedback>对 {0}（{1}）的心理反应；此前接受阶段：{2}；既往接触：{3} 次；{4} {5}，{6} {7}。</ME_Log_SymptomFeedback>
+  <ME_Log_Soothing>温和安抚：{0} 游戏小时</ME_Log_Soothing>
+  <ME_Log_Reset>三轴已清零</ME_Log_Reset>
+  <ME_Log_EventError>事件 {0} 处理失败：{1}: {2}</ME_Log_EventError>
+  <ME_Log_ProviderFailed>提供者 {0} 执行失败：{1}: {2}</ME_Log_ProviderFailed>
+  <ME_Log_BootstrapFailed>初始化 {0} 失败：{1}: {2}</ME_Log_BootstrapFailed>
+  <ME_Log_LucidFieldMissing>无法读取 {0} 字段，清醒旁观限制已跳过。</ME_Log_LucidFieldMissing>
+  <ME_Log_SymptomFailed>症状来源 {0} 读取失败：{1}: {2}</ME_Log_SymptomFailed>
+  <ME_SymptomFeedback_First>首次接触</ME_SymptomFeedback_First>
+  <ME_SymptomFeedback_Repeat>再次接触</ME_SymptomFeedback_Repeat>
+  <ME_SymptomFeedback_Stage>阶段加重</ME_SymptomFeedback_Stage>
+  <ME_Mono_StoicNeat1>我微微皱眉，暗自深呼吸一口，强迫紊乱的心跳重新回到节拍上。</ME_Mono_StoicNeat1>
+  <ME_Mono_StoicNeat2>察觉到旁人的视线时，指尖仍会轻颤半拍，只是不再急着刻意躲开了。</ME_Mono_StoicNeat2>
+  <ME_Mono_StoicNeat3>懒得再维持那副滴水不漏的镇定了，任由呼吸乱了分寸，反倒透了口气。</ME_Mono_StoicNeat3>
+  <ME_Mono_StoicNeat4>连心底最后一点紧绷都化开了，任由那些目光落下来，竟有种奇异的清净。</ME_Mono_StoicNeat4>
+  <ME_Mono_IronWill1>肩背绷得发硬，胸口闷得发慌，但我死死忍住没让指节露出一丝颤抖。</ME_Mono_IronWill1>
+  <ME_Mono_IronWill2>对着无处不在的打量暗自深呼吸，却忽然觉得自己这副硬扛的架势有些可笑。</ME_Mono_IronWill2>
+  <ME_Mono_IronWill3>随他们怎么看吧。松开紧攥的拳头、吐出一口长气，连紧绷的眉心都舒展了。</ME_Mono_IronWill3>
+  <ME_Mono_IronWill4>彻底卸下那副硬撑的壳子，迎着视线站定，心里反倒比从前更踏实。</ME_Mono_IronWill4>
+  <ME_Mono_Exhausted1>一被人盯着就忍不住皱眉，连装作若无其事都要耗掉半条命，真够累的。</ME_Mono_Exhausted1>
+  <ME_Mono_Exhausted2>耳根发烫就发烫吧，垂下眼皮缓口气，我已经懒得再费心躲闪了。</ME_Mono_Exhausted2>
+  <ME_Mono_Exhausted3>越躲越耗神，干脆放任身子微微发软，谁爱琢磨我的脸色都随他去。</ME_Mono_Exhausted3>
+  <ME_Mono_Exhausted4>眉心彻底松了下来，懒洋洋地任人打量，什么也不用防备，倒像放了假。</ME_Mono_Exhausted4>
+  <ME_Mono_Default1>一察觉到目光落在身上，后颈就忍不住泛起一层鸡皮疙瘩，连呼吸都跟着发紧。</ME_Mono_Default1>
+  <ME_Mono_Default2>指尖还会不自觉地微微颤抖，可那股想立刻找个地方藏起来的冲动已经淡了不少。</ME_Mono_Default2>
+  <ME_Mono_Default3>干脆深呼吸一口，不再把视线往地上躲，任由那点发烫的躁意慢慢散开。</ME_Mono_Default3>
+  <ME_Mono_Default4>不再费心去猜别人在想什么，整个人松松软软地迎着目光，心里反而敞亮得很。</ME_Mono_Default4>
+  <ME_Mono_Observer_StoicNeat1>光影歪了一寸，我默数着秒针，在心里对齐。</ME_Mono_Observer_StoicNeat1>
+  <ME_Mono_Observer_StoicNeat2>脚步停在旁边，那道目光落下来，我漏数一拍。</ME_Mono_Observer_StoicNeat2>
+  <ME_Mono_Observer_StoicNeat3>随时间走吧，光斑移偏了，我也懒得在心里扶正。</ME_Mono_Observer_StoicNeat3>
+  <ME_Mono_Observer_StoicNeat4>任由视线漫过，不再默数，连停滞都很工整。</ME_Mono_Observer_StoicNeat4>
+  <ME_Mono_Observer_IronWill1>有人在看，我一秒秒数着时间，绝不在心里示弱。</ME_Mono_Observer_IronWill1>
+  <ME_Mono_Observer_IronWill2>脚步远了又近，光影换了方向，僵持倒显多余。</ME_Mono_Observer_IronWill2>
+  <ME_Mono_Observer_IronWill3>爱看便看吧，我停下默数，随这道目光停留。</ME_Mono_Observer_IronWill3>
+  <ME_Mono_Observer_IronWill4>不再和静默较劲，任由光影流过，心底反而沉稳。</ME_Mono_Observer_IronWill4>
+  <ME_Mono_Observer_Exhausted1>又是一阵脚步声，连在心里应付目光都嫌累。</ME_Mono_Observer_Exhausted1>
+  <ME_Mono_Observer_Exhausted2>光线暗了半分，默数到一半忘了，也没什么不好。</ME_Mono_Observer_Exhausted2>
+  <ME_Mono_Observer_Exhausted3>视线停多久都行，反正不用回应，只管听着时间。</ME_Mono_Observer_Exhausted3>
+  <ME_Mono_Observer_Exhausted4>脚步像潮水退去，光影缓缓挪动，这样歇着真好。</ME_Mono_Observer_Exhausted4>
+  <ME_Mono_Observer_Default1>有人经过，我在心里默数，盼着脚步快些走远。</ME_Mono_Observer_Default1>
+  <ME_Mono_Observer_Default2>目光停了挺久，光影慢慢拉长，心里倒不慌了。</ME_Mono_Observer_Default2>
+  <ME_Mono_Observer_Default3>既然数不清过了多久，干脆放空，由着他们打量。</ME_Mono_Observer_Default3>
+  <ME_Mono_Observer_Default4>听着远处的脚步，光影一点点挪移，心静得像水。</ME_Mono_Observer_Default4>
+  <ME_Mono_Idle_StoicNeat>呼吸匀称，思绪条理分明，一切都在掌控之中。</ME_Mono_Idle_StoicNeat>
+  <ME_Mono_Idle_IronWill>心神沉定，耳边再杂的动静也掀不起半点波澜。</ME_Mono_Idle_IronWill>
+  <ME_Mono_Idle_Exhausted>脑子空空的，正好趁这会儿没什么事，喘口气歇着。</ME_Mono_Idle_Exhausted>
+  <ME_Mono_Idle_Default>心里平平静静的，身上也没什么异样。</ME_Mono_Idle_Default>
+  <ME_Thought_Mem_Flustered>窘迫不安</ME_Thought_Mem_Flustered>
+  <ME_Thought_Mem_Flustered_Desc>方才的亲近让心跳发紧，旁人的目光仿佛还落在身上。短暂的窘迫，会自行平复。</ME_Thought_Mem_Flustered_Desc>
+  <ME_Thought_Mem_SecretThrill>隐秘的悸动</ME_Thought_Mem_SecretThrill>
+  <ME_Thought_Mem_SecretThrill_Desc>那点被默许的越界在心底发烫，羞窘里混进了说不清的期待。过一阵子便会淡去。</ME_Thought_Mem_SecretThrill_Desc>
+  <ME_Thought_Mem_GuidedCalm>安稳的顺从</ME_Thought_Mem_GuidedCalm>
+  <ME_Thought_Mem_GuidedCalm_Desc>熟悉的暗示把纷乱抚平，只要照着被教会的那样做，就能安心。这份安稳不会久留。</ME_Thought_Mem_GuidedCalm_Desc>
+  <ME_Thought_Mem_ExposedAftermath_0>被看见后的余悸</ME_Thought_Mem_ExposedAftermath_0>
+  <ME_Thought_Mem_ExposedAftermath_0_Desc>被人看在眼里的感觉还黏在身上，脸热得发慌，只想赶紧躲开。余悸会自己退去。</ME_Thought_Mem_ExposedAftermath_0_Desc>
+  <ME_Thought_Mem_ExposedAftermath_1>被看穿的悸动</ME_Thought_Mem_ExposedAftermath_1>
+  <ME_Thought_Mem_ExposedAftermath_1_Desc>既然已经被看见，那点羞意反倒烧成了按捺不住的兴奋。这阵躁动很快就会散。</ME_Thought_Mem_ExposedAftermath_1_Desc>
+  <ME_Thought_Mem_ExposedAftermath_2>被注视下的安稳</ME_Thought_Mem_ExposedAftermath_2>
+  <ME_Thought_Mem_ExposedAftermath_2_Desc>有人在看也不慌了，只要顺着熟悉的暗示去做，心里就踏实。这份安稳只是暂时的。</ME_Thought_Mem_ExposedAftermath_2_Desc>
+  <ME_Thought_Mem_Afterglow>温存的余韵</ME_Thought_Mem_Afterglow>
+  <ME_Thought_Mem_Afterglow_Desc>一次没有负担的亲近，留下一点暖意。很快就会被日常冲淡。</ME_Thought_Mem_Afterglow_Desc>
+  <ME_Experience_Kind_SoloIntimate>独处的亲密</ME_Experience_Kind_SoloIntimate>
+  <ME_Experience_Kind_ConsensualPartner>与伴侣的亲密</ME_Experience_Kind_ConsensualPartner>
+  <ME_Experience_Kind_PublicExposure>当众暴露的经历</ME_Experience_Kind_PublicExposure>
+  <ME_Experience_Kind_GuidedCognitive>认知洗脑</ME_Experience_Kind_GuidedCognitive>
+  <ME_Experience_Kind_ExternalStructured>外部经历</ME_Experience_Kind_ExternalStructured>
+  <ME_Reason_RjwSolo>独处后的片刻</ME_Reason_RjwSolo>
+  <ME_Reason_RjwPartner>与伴侣相处的片刻</ME_Reason_RjwPartner>
+  <ME_Log_Experience>经历：{0}；羞耻 {1}，堕落 {2}，洗脑 {3}。</ME_Log_Experience>
+  <ME_Log_RjwHookMissing>未找到 RJW 钩子目标：{0}</ME_Log_RjwHookMissing>
+  <ME_Log_RjwHookFailed>挂载 RJW 钩子 {0} 失败：{1}: {2}</ME_Log_RjwHookFailed>
+  <ME_Log_RjwBridgeFailed>RJW 经历桥接失败：{0}: {1}</ME_Log_RjwBridgeFailed>
+  <ME_UI_MemoriesTitle>近期记忆想法</ME_UI_MemoriesTitle>
+  <ME_UI_NoMemories>暂无近期经历留下的短暂想法</ME_UI_NoMemories>
+  <ME_UI_MemoryLine>{0}　{1}　剩余 {2} 天</ME_UI_MemoryLine>
+  <ME_UI_GuideState>洗脑状态：{0}</ME_UI_GuideState>
+  <ME_UI_GuideContacts>洗脑关联 {0} 人</ME_UI_GuideContacts>
+  <ME_UI_WitnessContacts>近期目击者 {0} 人</ME_UI_WitnessContacts>
+  <ME_UI_ExperienceCount>已记录经历 {0} 次</ME_UI_ExperienceCount>
+  <ME_Guidance_None>未受洗脑</ME_Guidance_None>
+  <ME_Guidance_Emerging>初现洗脑</ME_Guidance_Emerging>
+  <ME_Guidance_Established>洗脑已建立</ME_Guidance_Established>
+  <ME_Guidance_Deep>深度洗脑</ME_Guidance_Deep>
+</LanguageData>

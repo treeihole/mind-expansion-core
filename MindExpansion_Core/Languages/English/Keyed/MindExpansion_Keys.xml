@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ME_Tab_Label>Mind</ME_Tab_Label>
+  <ME_UI_TabTitle>{0} - Mind</ME_UI_TabTitle>
+  <ME_UI_MoodLine>Total mood: {0}  {1}%</ME_UI_MoodLine>
+  <ME_UI_NoMood>Current mood is unavailable</ME_UI_NoMood>
+  <ME_UI_ShameMoodLine>{0}  {1}</ME_UI_ShameMoodLine>
+  <ME_UI_AxesTitle>Three axes</ME_UI_AxesTitle>
+  <ME_UI_Thresholds>Thresholds: {0}</ME_UI_Thresholds>
+  <ME_UI_Stage>Stage: {0}</ME_UI_Stage>
+  <ME_UI_SoothingActive>Ongoing gentle soothing</ME_UI_SoothingActive>
+  <ME_UI_SoothingInactive>No ongoing soothing</ME_UI_SoothingInactive>
+  <ME_UI_ThoughtsTitle>Current mood and thoughts</ME_UI_ThoughtsTitle>
+  <ME_UI_NoThoughts>No active mood thoughts</ME_UI_NoThoughts>
+  <ME_UI_LogsTitle>Recent log</ME_UI_LogsTitle>
+  <ME_UI_NoLogs>No log entries</ME_UI_NoLogs>
+  <ME_UI_Yes>Yes</ME_UI_Yes>
+  <ME_UI_No>No</ME_UI_No>
+  <ME_Axis_Shame>Shame</ME_Axis_Shame>
+  <ME_Axis_Corruption>Corruption</ME_Axis_Corruption>
+  <ME_Axis_Brainwashing>Brainwashing</ME_Axis_Brainwashing>
+  <ME_Stage_Resistant>Resistant</ME_Stage_Resistant>
+  <ME_Stage_Wavering>Wavering</ME_Stage_Wavering>
+  <ME_Stage_Reckless>Uninhibited</ME_Stage_Reckless>
+  <ME_Stage_Indulgent>Indulgent</ME_Stage_Indulgent>
+  <ME_Temperament_StoicNeat>Stoic, Neat</ME_Temperament_StoicNeat>
+  <ME_Temperament_IronWill>Iron Will</ME_Temperament_IronWill>
+  <ME_Temperament_Exhausted>Exhausted</ME_Temperament_Exhausted>
+  <ME_Temperament_Default>Default</ME_Temperament_Default>
+  <ME_Thought_Shame_N1>Shame - Uneasy</ME_Thought_Shame_N1>
+  <ME_Thought_Shame_N2>Shame - Heavy</ME_Thought_Shame_N2>
+  <ME_Thought_Shame_N3>Shame - Agonizing</ME_Thought_Shame_N3>
+  <ME_Thought_Shame_P1>Shame - Secret Thrill</ME_Thought_Shame_P1>
+  <ME_Thought_Shame_P2>Shame - Indulgent Pleasure</ME_Thought_Shame_P2>
+  <ME_Thought_Shame_P3>Shame - Deep Indulgence</ME_Thought_Shame_P3>
+  <ME_Thought_Soothing>Gentle soothing</ME_Thought_Soothing>
+  <ME_Hediff_GentleSoothing>Gentle soothing</ME_Hediff_GentleSoothing>
+  <ME_Hediff_GentleSoothing_Desc>Mild pain relief, a positive mood, and temporary anxiety relief. The effect fades by itself.</ME_Hediff_GentleSoothing_Desc>
+  <ME_Settings_Category>Mind Expansion</ME_Settings_Category>
+  <ME_Settings_ShameDecayPerHour>Shame decay (per game hour)</ME_Settings_ShameDecayPerHour>
+  <ME_Settings_CorruptionDecayPerDay>Corruption decay (per game day)</ME_Settings_CorruptionDecayPerDay>
+  <ME_Settings_BrainwashingDecayPerDay>Brainwashing decay (per game day)</ME_Settings_BrainwashingDecayPerDay>
+  <ME_Settings_EnableRjwBridge>Enable RJW bridge</ME_Settings_EnableRjwBridge>
+  <ME_Settings_RjwStatus_NotLoaded>RJW status: RimJobWorld (optional) is not active. Core and extensions are running standalone with the RJW bridge off.</ME_Settings_RjwStatus_NotLoaded>
+  <ME_Settings_RjwStatus_Incompatible>RJW status: RimJobWorld was detected, but this version is incompatible. The RJW bridge has been automatically disabled.</ME_Settings_RjwStatus_Incompatible>
+  <ME_Settings_RjwStatus_Active>RJW status: RimJobWorld is active and the RJW bridge is enabled.</ME_Settings_RjwStatus_Active>
+  <ME_Settings_RjwStatus_Disabled>RJW status: RimJobWorld is active, but the RJW bridge is turned off in settings.</ME_Settings_RjwStatus_Disabled>
+  <ME_DebugCategory>ME_ Mind Expansion</ME_DebugCategory>
+  <ME_Debug_WindowTitle>Mind Expansion - Debug</ME_Debug_WindowTitle>
+  <ME_Debug_OpenWindow>Open debug window</ME_Debug_OpenWindow>
+  <ME_Debug_OpenTab>Open mind tab</ME_Debug_OpenTab>
+  <ME_Debug_SelectPawn>Select an eligible pawn first</ME_Debug_SelectPawn>
+  <ME_Debug_NotEligible>This pawn is not an eligible adult humanlike</ME_Debug_NotEligible>
+  <ME_Debug_NoPawn>No pawn available</ME_Debug_NoPawn>
+  <ME_Debug_Pawn>Pawn: {0}</ME_Debug_Pawn>
+  <ME_Debug_Temperament>Temperament: {0}</ME_Debug_Temperament>
+  <ME_Debug_ZeroAxes>Zero all axes</ME_Debug_ZeroAxes>
+  <ME_Debug_Set54>Corruption 54</ME_Debug_Set54>
+  <ME_Debug_Set55>Corruption 55</ME_Debug_Set55>
+  <ME_Debug_DisableLucid>Disable manual lucid observer</ME_Debug_DisableLucid>
+  <ME_Debug_EnableLucid>Enable manual lucid observer</ME_Debug_EnableLucid>
+  <ME_Debug_Soothing>Gentle soothing</ME_Debug_Soothing>
+  <ME_Debug_Diagnostics>Diagnostics</ME_Debug_Diagnostics>
+  <ME_Debug_Consciousness>Consciousness: {0}</ME_Debug_Consciousness>
+  <ME_Debug_Moving>Moving: {0}</ME_Debug_Moving>
+  <ME_Debug_Downed>Downed: {0}</ME_Debug_Downed>
+  <ME_Debug_Awake>Can be awake: {0}</ME_Debug_Awake>
+  <ME_Debug_CanMove>Can move: {0}</ME_Debug_CanMove>
+  <ME_Debug_Dead>Dead: {0}</ME_Debug_Dead>
+  <ME_Debug_MentalState>Mental state: {0}</ME_Debug_MentalState>
+  <ME_Debug_ManualLucid>Manual lucid observer: {0}</ME_Debug_ManualLucid>
+  <ME_Debug_Lucid>Effective lucid observer: {0}</ME_Debug_Lucid>
+  <ME_Debug_ActionRestricted>Autonomous action restricted: {0}</ME_Debug_ActionRestricted>
+  <ME_Debug_Mood>Mood: {0}</ME_Debug_Mood>
+  <ME_Debug_Stage>Corruption stage: {0}</ME_Debug_Stage>
+  <ME_Debug_Logs>Recent 10 log entries</ME_Debug_Logs>
+  <ME_Debug_NoLogs>No log entries</ME_Debug_NoLogs>
+  <ME_Log_ShameChanged>Shame: {0} → {1}</ME_Log_ShameChanged>
+  <ME_Log_CorruptionChanged>Corruption: {0} → {1}</ME_Log_CorruptionChanged>
+  <ME_Log_BrainwashingChanged>Brainwashing: {0} → {1}</ME_Log_BrainwashingChanged>
+  <ME_Log_LucidOn>Manual lucid observer: on</ME_Log_LucidOn>
+  <ME_Log_LucidOff>Manual lucid observer: off</ME_Log_LucidOff>
+  <ME_Log_SymptomFeedback>Reaction to {0} ({1}); acceptance stage before: {2}; prior contacts: {3}; {4} {5}, {6} {7}.</ME_Log_SymptomFeedback>
+  <ME_Log_Soothing>Gentle soothing: {0} game hours</ME_Log_Soothing>
+  <ME_Log_Reset>All three axes reset</ME_Log_Reset>
+  <ME_Log_EventError>Event {0} failed: {1}: {2}</ME_Log_EventError>
+  <ME_Log_ProviderFailed>Provider {0} failed: {1}: {2}</ME_Log_ProviderFailed>
+  <ME_Log_BootstrapFailed>Bootstrap {0} failed: {1}: {2}</ME_Log_BootstrapFailed>
+  <ME_Log_LucidFieldMissing>Could not read {0}; lucid observer restrictions were skipped.</ME_Log_LucidFieldMissing>
+  <ME_Log_SymptomFailed>Symptom source {0} failed: {1}: {2}</ME_Log_SymptomFailed>
+  <ME_SymptomFeedback_First>first contact</ME_SymptomFeedback_First>
+  <ME_SymptomFeedback_Repeat>repeat contact</ME_SymptomFeedback_Repeat>
+  <ME_SymptomFeedback_Stage>stage advance</ME_SymptomFeedback_Stage>
+  <ME_Mono_StoicNeat1>I knit my brow and draw a slow breath, forcing my racing pulse back onto its beat.</ME_Mono_StoicNeat1>
+  <ME_Mono_StoicNeat2>My fingertips still give a faint tremor when someone looks my way, though I no longer rush to hide it.</ME_Mono_StoicNeat2>
+  <ME_Mono_StoicNeat3>Why bother keeping up that spotless composure? Letting my breathing slip feels oddly relieving.</ME_Mono_StoicNeat3>
+  <ME_Mono_StoicNeat4>Even the last knot of tension has dissolved; letting their eyes rest on me brings a strange quiet.</ME_Mono_StoicNeat4>
+  <ME_Mono_IronWill1>My shoulders are stiff as stone and my chest feels tight, yet I hold still so my knuckles will not tremble.</ME_Mono_IronWill1>
+  <ME_Mono_IronWill2>Taking a deep breath under all those staring eyes, I suddenly find my own stubborn posture laughable.</ME_Mono_IronWill2>
+  <ME_Mono_IronWill3>Let them stare all they like. Unclenching my fists and exhaling slowly even smooths the furrow in my brow.</ME_Mono_IronWill3>
+  <ME_Mono_IronWill4>Dropping that rigid shell and standing open to their gaze leaves me steadier than before.</ME_Mono_IronWill4>
+  <ME_Mono_Exhausted1>I can't help frowning whenever someone stares—pretending not to notice drains half my energy.</ME_Mono_Exhausted1>
+  <ME_Mono_Exhausted2>Let my ears burn if they want. I lower my eyes, catch a breath, and stop bothering to duck away.</ME_Mono_Exhausted2>
+  <ME_Mono_Exhausted3>Hiding only wears me out more; I let my body go a little soft and leave them to read whatever they like.</ME_Mono_Exhausted3>
+  <ME_Mono_Exhausted4>My brow finally unknits. Letting people look while I defend nothing feels almost like a holiday.</ME_Mono_Exhausted4>
+  <ME_Mono_Default1>The moment I feel eyes on me, goosebumps prickle along the back of my neck and my breath catches.</ME_Mono_Default1>
+  <ME_Mono_Default2>My fingers still tremble a little on their own, yet the urge to run and hide has faded.</ME_Mono_Default2>
+  <ME_Mono_Default3>I take a deep breath, stop staring at the floor, and let that warm restlessness spread.</ME_Mono_Default3>
+  <ME_Mono_Default4>Done guessing what others are thinking. Meeting their gaze relaxed and unguarded leaves me feeling clear.</ME_Mono_Default4>
+  <ME_Mono_Observer_StoicNeat1>The light has tilted an inch. I count the seconds and line up time inside.</ME_Mono_Observer_StoicNeat1>
+  <ME_Mono_Observer_StoicNeat2>Footsteps pause beside me. A gaze settles, and I lose count for a beat.</ME_Mono_Observer_StoicNeat2>
+  <ME_Mono_Observer_StoicNeat3>Let time go. The light spot has drifted; I do not bother straightening it in my mind.</ME_Mono_Observer_StoicNeat3>
+  <ME_Mono_Observer_StoicNeat4>I let the eyes wash over me. I stop counting; even stillness feels neat and orderly.</ME_Mono_Observer_StoicNeat4>
+  <ME_Mono_Observer_IronWill1>Someone is watching. I count the seconds, refusing to show weakness even inside.</ME_Mono_Observer_IronWill1>
+  <ME_Mono_Observer_IronWill2>Footsteps recede and return; the light changes direction. The standoff feels pointless.</ME_Mono_Observer_IronWill2>
+  <ME_Mono_Observer_IronWill3>Look if you like. I stop counting and let the gaze linger.</ME_Mono_Observer_IronWill3>
+  <ME_Mono_Observer_IronWill4>I stop wrestling with the silence and let light and shadow flow past. My mind settles instead.</ME_Mono_Observer_IronWill4>
+  <ME_Mono_Observer_Exhausted1>More footsteps. Even answering their eyes inside my head feels like too much.</ME_Mono_Observer_Exhausted1>
+  <ME_Mono_Observer_Exhausted2>The light dims a little. I forget halfway through counting, and that is fine.</ME_Mono_Observer_Exhausted2>
+  <ME_Mono_Observer_Exhausted3>They can look as long as they like. I do not have to answer; I just listen to time.</ME_Mono_Observer_Exhausted3>
+  <ME_Mono_Observer_Exhausted4>Footsteps ebb like a tide and the light creeps on. It is good to rest like this.</ME_Mono_Observer_Exhausted4>
+  <ME_Mono_Observer_Default1>Someone passes. I count inside and wish their steps would hurry away.</ME_Mono_Observer_Default1>
+  <ME_Mono_Observer_Default2>The gaze stays a long while and the light stretches slowly. Strangely, I am not nervous.</ME_Mono_Observer_Default2>
+  <ME_Mono_Observer_Default3>Since I cannot tell how long it has been, I let my mind go blank and let them look.</ME_Mono_Observer_Default3>
+  <ME_Mono_Observer_Default4>I listen to footsteps far away as the light shifts bit by bit. My mind is as still as water.</ME_Mono_Observer_Default4>
+  <ME_Mono_Idle_StoicNeat>Breathing even, thoughts in order. Everything is under control.</ME_Mono_Idle_StoicNeat>
+  <ME_Mono_Idle_IronWill>My mind is steady; whatever noise goes on around me makes no ripple.</ME_Mono_Idle_IronWill>
+  <ME_Mono_Idle_Exhausted>Head empty. Good a time as any to catch my breath and rest.</ME_Mono_Idle_Exhausted>
+  <ME_Mono_Idle_Default>Quiet inside, nothing out of the ordinary.</ME_Mono_Idle_Default>
+  <ME_Thought_Mem_Flustered>Flustered</ME_Thought_Mem_Flustered>
+  <ME_Thought_Mem_Flustered_Desc>The recent closeness left my heart tight and their eyes still seem to rest on me. This embarrassment fades by itself.</ME_Thought_Mem_Flustered_Desc>
+  <ME_Thought_Mem_SecretThrill>Secret thrill</ME_Thought_Mem_SecretThrill>
+  <ME_Thought_Mem_SecretThrill_Desc>That permitted boundary warms inside me; embarrassment has mixed with a restless anticipation. It will pass soon.</ME_Thought_Mem_SecretThrill_Desc>
+  <ME_Thought_Mem_GuidedCalm>Conditioned calm</ME_Thought_Mem_GuidedCalm>
+  <ME_Thought_Mem_GuidedCalm_Desc>A familiar suggestion smooths away the noise. Doing as taught brings calm. This steadiness will not last.</ME_Thought_Mem_GuidedCalm_Desc>
+  <ME_Thought_Mem_ExposedAftermath_0>Lingering exposure</ME_Thought_Mem_ExposedAftermath_0>
+  <ME_Thought_Mem_ExposedAftermath_0_Desc>Being seen still clings to me; my face burns and I want to hide. The shock fades on its own.</ME_Thought_Mem_ExposedAftermath_0_Desc>
+  <ME_Thought_Mem_ExposedAftermath_1>Exposed thrill</ME_Thought_Mem_ExposedAftermath_1>
+  <ME_Thought_Mem_ExposedAftermath_1_Desc>If they have already seen, the shame burns into an unsettled excitement. The restlessness passes quickly.</ME_Thought_Mem_ExposedAftermath_1_Desc>
+  <ME_Thought_Mem_ExposedAftermath_2>Watched calm</ME_Thought_Mem_ExposedAftermath_2>
+  <ME_Thought_Mem_ExposedAftermath_2_Desc>Being watched no longer panics me. Following the familiar suggestion keeps me steady. This calm is only temporary.</ME_Thought_Mem_ExposedAftermath_2_Desc>
+  <ME_Thought_Mem_Afterglow>Warm afterglow</ME_Thought_Mem_Afterglow>
+  <ME_Thought_Mem_Afterglow_Desc>An easy closeness leaves a little warmth behind. Daily life will soon wash it away.</ME_Thought_Mem_Afterglow_Desc>
+  <ME_Experience_Kind_SoloIntimate>Solo intimacy</ME_Experience_Kind_SoloIntimate>
+  <ME_Experience_Kind_ConsensualPartner>Consensual intimacy with a partner</ME_Experience_Kind_ConsensualPartner>
+  <ME_Experience_Kind_PublicExposure>Public exposure</ME_Experience_Kind_PublicExposure>
+  <ME_Experience_Kind_GuidedCognitive>Cognitive brainwashing</ME_Experience_Kind_GuidedCognitive>
+  <ME_Experience_Kind_ExternalStructured>External experience</ME_Experience_Kind_ExternalStructured>
+  <ME_Reason_RjwSolo>A private moment alone</ME_Reason_RjwSolo>
+  <ME_Reason_RjwPartner>A moment with a partner</ME_Reason_RjwPartner>
+  <ME_Log_Experience>Experience: {0}; shame {1}, corruption {2}, brainwashing {3}.</ME_Log_Experience>
+  <ME_Log_RjwHookMissing>RJW hook target was not found: {0}</ME_Log_RjwHookMissing>
+  <ME_Log_RjwHookFailed>Failed to install RJW hook {0}: {1}: {2}</ME_Log_RjwHookFailed>
+  <ME_Log_RjwBridgeFailed>RJW experience bridge failed: {0}: {1}</ME_Log_RjwBridgeFailed>
+  <ME_UI_MemoriesTitle>Recent memory thoughts</ME_UI_MemoriesTitle>
+  <ME_UI_NoMemories>No short-lived thoughts from recent experiences</ME_UI_NoMemories>
+  <ME_UI_MemoryLine>{0}  {1}  {2} days left</ME_UI_MemoryLine>
+  <ME_UI_GuideState>Brainwashing state: {0}</ME_UI_GuideState>
+  <ME_UI_GuideContacts>Brainwashing contacts: {0}</ME_UI_GuideContacts>
+  <ME_UI_WitnessContacts>Recent witnesses: {0}</ME_UI_WitnessContacts>
+  <ME_UI_ExperienceCount>Recorded experiences: {0}</ME_UI_ExperienceCount>
+  <ME_Guidance_None>Not brainwashed</ME_Guidance_None>
+  <ME_Guidance_Emerging>Early brainwashing</ME_Guidance_Emerging>
+  <ME_Guidance_Established>Established brainwashing</ME_Guidance_Established>
+  <ME_Guidance_Deep>Deep brainwashing</ME_Guidance_Deep>
+</LanguageData>

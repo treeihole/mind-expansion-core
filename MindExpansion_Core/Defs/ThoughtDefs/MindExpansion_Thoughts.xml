@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Legacy def kept for old saves and external references. M3.2 removes the permanent
+    axis-scaled mood lock: ThoughtWorker_ShameMood is always inactive. Momentary feelings
+    are time limited Thought_Memory defs below which are granted by RecordExperience.
+  -->
+  <ThoughtDef>
+    <defName>ME_ShameMood</defName>
+    <workerClass>MindExpansion.Thoughts.ThoughtWorker_ShameMood</workerClass>
+    <stages>
+      <li>
+        <label>ME_Thought_Shame_N1</label>
+        <description>Legacy: 25 ≤ Shame &lt; 50 · Corruption &lt; 55 (inactive)</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>ME_Thought_Shame_N2</label>
+        <description>Legacy: 50 ≤ Shame &lt; 75 · Corruption &lt; 55 (inactive)</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+      <li>
+        <label>ME_Thought_Shame_N3</label>
+        <description>Legacy: Shame ≥ 75 · Corruption &lt; 55 (inactive)</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>ME_Thought_Shame_P1</label>
+        <description>Legacy: 25 ≤ Shame &lt; 50 · Corruption ≥ 55 (inactive)</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>ME_Thought_Shame_P2</label>
+        <description>Legacy: 50 ≤ Shame &lt; 75 · Corruption ≥ 55 (inactive)</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+      <li>
+        <label>ME_Thought_Shame_P3</label>
+        <description>Legacy: Shame ≥ 75 · Corruption ≥ 55 (inactive)</description>
+        <baseMoodEffect>14</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ME_SoothingMood</defName>
+    <workerClass>MindExpansion.Thoughts.ThoughtWorker_SoothingMood</workerClass>
+    <stages>
+      <li>
+        <label>ME_Thought_Soothing</label>
+        <description>Mild pain relief, a positive mood, and temporary anxiety relief. The effect fades by itself.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Time limited post-experience memories. Labels and descriptions are localized from
+       the Keyed language files by MindExpansionBootstrap.LocalizeOwnDefLabels. -->
+  <ThoughtDef>
+    <defName>ME_Mem_Flustered</defName>
+    <durationDays>0.75</durationDays>
+    <stackLimit>2</stackLimit>
+    <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>Flustered</label>
+        <description>Short lived embarrassment after an experience the pawn is not ready to accept yet.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ME_Mem_SecretThrill</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>2</stackLimit>
+    <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>Secret thrill</label>
+        <description>Short lived secret pleasure and restlessness after an experience the pawn has come to accept.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ME_Mem_GuidedCalm</defName>
+    <durationDays>1.25</durationDays>
+    <stackLimit>2</stackLimit>
+    <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>Guided calm</label>
+        <description>Short lived calm submission after explicit cognitive guidance. Distinct from the pleasure of high corruption.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ME_Mem_ExposedAftermath</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>2</stackLimit>
+    <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>Exposed aftermath</label>
+        <description>Short lived lingering dread after being publicly witnessed.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>Exposed thrill</label>
+        <description>Short lived thrill of being seen, coloured by an already accepted corruption.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>Watched calm</label>
+        <description>Short lived calm under observation, coloured by established guidance.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ME_Mem_Afterglow</defName>
+    <durationDays>0.5</durationDays>
+    <stackLimit>2</stackLimit>
+    <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>Warm afterglow</label>
+        <description>Short lived warmth after a low-pressure intimate experience.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

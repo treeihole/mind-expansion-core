@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModsConfigData>
+  <version>1.6.4871 rev591</version>
+  <activeMods>
+    <li>brrainz.harmony</li>
+    <li>ludeon.rimworld</li>
+    <li>rim.job.world</li>
+    <li>xp.mindexpansion.core</li>
+    <li>xp.mindexpansion.qa</li>
+  </activeMods>
+  <knownExpansions />
+</ModsConfigData>

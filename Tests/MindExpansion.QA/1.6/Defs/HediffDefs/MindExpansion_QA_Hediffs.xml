@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>ME_QA_MovingProbe</defName>
+    <label>QA moving probe</label>
+    <description>Isolated test hediff used only by the MindExpansion QA harness to probe vanilla movement capacity thresholds.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>0.10</initialSeverity>
+    <maxSeverity>1.00</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>25%</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>0.25</postFactor>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.20</minSeverity>
+        <label>16%</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>0.16</postFactor>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.40</minSeverity>
+        <label>15%</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>0.15</postFactor>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.60</minSeverity>
+        <label>14%</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>0.14</postFactor>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.80</minSeverity>
+        <label>0%</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>0.00</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>ME_QA_Consciousness35Probe</defName>
+    <label>QA consciousness 35% probe</label>
+    <description>Isolated test hediff used only by the MindExpansion QA harness to probe a 35% consciousness overlay.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>0.50</initialSeverity>
+    <maxSeverity>1.00</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>35%</label>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <postFactor>0.35</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>
