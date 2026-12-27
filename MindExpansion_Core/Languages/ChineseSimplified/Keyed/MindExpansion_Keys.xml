@@ -156,7 +156,7 @@
   <ME_UI_NoMemories>暂无近期经历留下的短暂想法</ME_UI_NoMemories>
   <ME_UI_MemoryLine>{0}　{1}　剩余 {2} 天</ME_UI_MemoryLine>
   <ME_UI_GuideState>洗脑状态：{0}</ME_UI_GuideState>
-  <ME_UI_GuideContacts>洗脑关联 {0} 人</ME_UI_GuideContacts>
+  <ME_UI_GuideContacts>近五天引导者 {0} 人</ME_UI_GuideContacts>
   <ME_UI_WitnessContacts>近期目击者 {0} 人</ME_UI_WitnessContacts>
   <ME_UI_ExperienceCount>已记录经历 {0} 次</ME_UI_ExperienceCount>
   <ME_Guidance_None>未受洗脑</ME_Guidance_None>

@@ -309,6 +309,14 @@ namespace MindExpansion.UI
                     detail += "    " + (comp.IsGentleSoothingActive
                         ? MindExpansionText.T("ME_UI_SoothingActive")
                         : MindExpansionText.T("ME_UI_SoothingInactive"));
+                    if (comp.FloatingCultivation > 0f || comp.CultivationSediment > 0f)
+                    {
+                        detail += "\n" + MindExpansionText.T(
+                            "ME_R1_UI_Cultivation",
+                            comp.FloatingCultivation.ToString("0.0", CultureInfo.InvariantCulture),
+                            comp.CultivationSediment.ToString("0.0", CultureInfo.InvariantCulture),
+                            comp.CultivationTier);
+                    }
                 }
 
                 float detailHeight = Text.CalcHeight(detail, width);

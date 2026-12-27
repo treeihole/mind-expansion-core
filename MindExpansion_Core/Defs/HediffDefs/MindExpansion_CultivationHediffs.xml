@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- R1 migrated defNames: old save references stay valid; runtime class now lives in Core. -->
+  <HediffDef>
+    <defName>ME_Erosion_Sediment</defName>
+    <hediffClass>MindExpansion.Hediff_CultivationSediment</hediffClass>
+    <label>Deep Brainwashing Sediment</label>
+    <description>Stubborn sediment left deep in the mind by repeated guidance. Floating fades on its own, but sediment does not; it can only be reduced through cognitive debridement, a biosculpter cycle, or powered sleep acceleration.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>0.15</initialSeverity>
+    <minSeverity>0.01</minSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <defaultLabelColor>(0.55, 0.78, 0.92)</defaultLabelColor>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>ME_Erosion_InductionEcho</defName>
+    <hediffClass>MindExpansion.Hediff_CultivationInductionEcho</hediffClass>
+    <label>Induction Band Echo</label>
+    <description>Recent deepening induction during a psychic wave or emanator field temporarily intensifies soothing comfort, or translates a drone's sting into an odd calm.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <defaultLabelColor>(0.68, 0.62, 0.96)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>90000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>ME_Erosion_DebridementRecovery</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Post-Debridement Recovery</label>
+    <description>A brief recovery period after deep cognitive debridement. Neural pathways are still recalibrating, leaving thought and movement slightly sluggish.</description>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <defaultLabelColor>(0.88, 0.72, 0.50)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>120000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.15</offset></li>
+          <li><capacity>Moving</capacity><offset>-0.15</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Six legacy influence entries. Core gates actual stat/cap effects by current depth. -->
+  <HediffDef Name="ME_Echo_PoolBase" Abstract="True">
+    <hediffClass>MindExpansion.Hediff_BrainwashInfluence</hediffClass>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <defaultLabelColor>(0.62, 0.86, 0.82)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>150000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ME_Echo_PoolBase">
+    <defName>ME_Echo_MechanicalFocus</defName>
+    <label>Brainwashing Effect: Mechanical Focus</label>
+    <description>Hands fall into a practiced rhythm and work moves faster, though finished items more easily lose their spark. Active only while sediment is deep.</description>
+    <stages><li><statFactors><WorkSpeedGlobal>1.20</WorkSpeedGlobal></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="ME_Echo_PoolBase">
+    <defName>ME_Echo_SocialDetachment</defName>
+    <label>Brainwashing Effect: Social Detachment</label>
+    <description>Interest in small talk fades and quiet solitude feels preferable. Can also appear at shallow sediment levels.</description>
+    <stages><li><statOffsets><SocialImpact>-0.20</SocialImpact></statOffsets></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="ME_Echo_PoolBase">
+    <defName>ME_Echo_FrequencyAffinity</defName>
+    <label>Brainwashing Effect: Frequency Affinity</label>
+    <description>Resonance with psychic waves comes more easily and psychic sensitivity rises. Active only while sediment is deep.</description>
+    <stages><li><statOffsets><PsychicSensitivity>0.25</PsychicSensitivity></statOffsets></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="ME_Echo_PoolBase">
+    <defName>ME_Echo_ShallowRest</defName>
+    <label>Brainwashing Effect: Shallow Rest</label>
+    <description>Rest recovers faster in a shallow rhythm, while learning new skills becomes less efficient. Active only while sediment is deep.</description>
+    <stages><li><statFactors><RestRateMultiplier>1.15</RestRateMultiplier><GlobalLearningFactor>0.90</GlobalLearningFactor></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="ME_Echo_PoolBase">
+    <defName>ME_Echo_BriefTrance</defName>
+    <label>Brainwashing Effect: Brief Trance</label>
+    <description>Brief moments of staring blankly as if listening to an echo already gone; movement and manipulation slow slightly. Active only while sediment is deep.</description>
+    <stages><li><capMods><li><capacity>Moving</capacity><offset>-0.10</offset></li><li><capacity>Manipulation</capacity><offset>-0.10</offset></li></capMods></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="ME_Echo_PoolBase">
+    <defName>ME_Echo_SelflessLabor</defName>
+    <label>Brainwashing Effect: Selfless Labor</label>
+    <description>Pain and tedium feel distant and there is little urge for recreation, yet learning new skills almost stops. Active only while sediment is deep.</description>
+    <stages><li><painFactor>0.85</painFactor><statFactors><JoyFallRateFactor>0.75</JoyFallRateFactor><GlobalLearningFactor>0.75</GlobalLearningFactor></statFactors></li></stages>
+  </HediffDef>
+</Defs>

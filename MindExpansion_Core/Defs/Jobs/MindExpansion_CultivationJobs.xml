@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>ME_Erosion_SoothePawn</defName>
+    <driverClass>MindExpansion.JobDriver_SoothePawn</driverClass>
+    <reportString>soothing TargetA calmly.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+  <JobDef>
+    <defName>ME_Erosion_InducePawn</defName>
+    <driverClass>MindExpansion.JobDriver_InducePawn</driverClass>
+    <reportString>deepening induction on TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+  <JobDef>
+    <defName>ME_Erosion_TuneEmanator</defName>
+    <driverClass>MindExpansion.JobDriver_TuneEmanator</driverClass>
+    <reportString>tuning TargetA's frequency band.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+</Defs>

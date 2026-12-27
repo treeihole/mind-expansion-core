@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThoughtDef>
+    <defName>ME_Erosion_InductionMood</defName>
+    <workerClass>MindExpansion.ThoughtWorker_CultivationInductionMood</workerClass>
+    <effectMultiplyingStat>PsychicSensitivity</effectMultiplyingStat>
+    <stages>
+      <li><label>Sinking into a soothing band</label><description>Letting go along with that warm whisper brings a richer pleasure than usual, yet a faint echo lingers behind.</description><baseMoodEffect>10</baseMoodEffect></li>
+      <li><label>Yielding to a low drone</label><description>I stopped fighting the whisper. Following its rhythm under guidance turned irritation into an odd calm.</description><baseMoodEffect>16</baseMoodEffect></li>
+      <li><label>Yielding to a medium drone</label><description>The grating noise settled into an even beat. Once the resistance faded, only quiet steadiness remained.</description><baseMoodEffect>28</baseMoodEffect></li>
+      <li><label>Yielding to a high drone</label><description>The piercing shriek fell into order under guidance. Once I stopped struggling, my mind went startlingly still.</description><baseMoodEffect>36</baseMoodEffect></li>
+      <li><label>Yielding to an extreme drone</label><description>I gave up resisting in the middle of the storm. Every sharp edge flattened into cold repose.</description><baseMoodEffect>46</baseMoodEffect></li>
+      <li><label>Immersed in an emanator band</label><description>Under guidance the emanator's hum feels effortless to lean into. I just want to keep working within this calm.</description><baseMoodEffect>8</baseMoodEffect></li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ME_Erosion_OverclockEmanatorMood</defName>
+    <workerClass>MindExpansion.ThoughtWorker_CultivationOverclockMood</workerClass>
+    <effectMultiplyingStat>PsychicSensitivity</effectMultiplyingStat>
+    <stages>
+      <li><label>Overclocked emanator afterglow</label><description>The overclocked band feels thick enough to touch, and my thoughts drift softly downward.</description><baseMoodEffect>6</baseMoodEffect></li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- R1 implicit attachment (Neon-R2 layered progression): one situational mood at a time, never a label or per-person stack. -->
+  <ThoughtDef>
+    <defName>ME_R1_AttachmentMood</defName>
+    <workerClass>MindExpansion.ThoughtWorker_CultivationAttachmentMood</workerClass>
+    <stages>
+      <li><label>Easy to be around</label><description>Talking with someone familiar nearby makes the day feel a little lighter.</description><baseMoodEffect>2</baseMoodEffect></li>
+      <li><label>A familiar presence nearby</label><description>Knowing that person is still around helps me feel steady; I don't have to decide everything on my own.</description><baseMoodEffect>4</baseMoodEffect></li>
+      <li><label>A quiet sense of absence</label><description>It feels a bit too quiet without someone familiar around, and my thoughts wander more easily.</description><baseMoodEffect>-3</baseMoodEffect></li>
+      <li><label>Someone familiar is still here</label><description>Having someone familiar nearby still keeps me grounded, though a spot inside still feels empty.</description><baseMoodEffect>1</baseMoodEffect></li>
+      <li><label>Good to see a familiar face</label><description>Seeing that familiar face back around camp makes my shoulders relax.</description><baseMoodEffect>5</baseMoodEffect></li>
+      <li><label>Deeply at ease nearby</label><description>With that familiar presence close by, I hardly feel the need to second-guess myself. Everything settles into place.</description><baseMoodEffect>5</baseMoodEffect></li>
+      <li><label>An empty spot</label><description>I can't quite put my finger on it, but something feels missing. Normally I would just ask them about things like this.</description><baseMoodEffect>-6</baseMoodEffect></li>
+      <li><label>A familiar face returned</label><description>That vague unease has finally lifted. I can settle into the day again.</description><baseMoodEffect>7</baseMoodEffect></li>
+    </stages>
+  </ThoughtDef>
+</Defs>

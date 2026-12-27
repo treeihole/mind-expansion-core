@@ -17,7 +17,7 @@ namespace MindExpansion
         }
     }
 
-    public class Comp_MindExpansion : ThingComp
+    public partial class Comp_MindExpansion : ThingComp
     {
         public const int LogLimit = 10;
         public const int GentleSoothingDurationTicks = 60000;
@@ -37,7 +37,8 @@ namespace MindExpansion
 
         private float shame;
         private float corruption;
-        private float brainwashing;
+        // R1: ordinary/legacy contribution. Floating and sediment are independent parts.
+        private float otherBrainwashing;
         private bool lucidObserver;
         private bool abnormalActivity;
         private bool timersInitialized;
@@ -101,7 +102,15 @@ namespace MindExpansion
 
         public float Brainwashing
         {
-            get { return IsEligible ? MindExpansionRules.SanitizeAxis(brainwashing) : 0f; }
+            get
+            {
+                return IsEligible
+                    ? MindExpansionCultivationTuning.TotalBrainwashing(
+                        otherBrainwashing,
+                        cultivationFloating,
+                        cultivationSediment)
+                    : 0f;
+            }
         }
 
         public CorruptionStage Stage
@@ -329,6 +338,7 @@ namespace MindExpansion
             base.PostSpawnSetup(respawningAfterLoad);
             EnsureTimers();
             observationInitialized = false;
+            InitializeCultivationActivation(respawningAfterLoad);
             ValidateEligibilityAndClear();
             InitializeLucidBaseline();
         }
@@ -349,7 +359,7 @@ namespace MindExpansion
 
             Scribe_Values.Look(ref shame, "ME_Shame", 0f);
             Scribe_Values.Look(ref corruption, "ME_Corruption", 0f);
-            Scribe_Values.Look(ref brainwashing, "ME_Brainwashing", 0f);
+            Scribe_Values.Look(ref otherBrainwashing, "ME_Brainwashing", 0f);
             Scribe_Values.Look(ref lucidObserver, "ME_LucidObserver", false);
             Scribe_Values.Look(ref abnormalActivity, "ME_AbnormalActivity", false);
             Scribe_Values.Look(ref timersInitialized, "ME_TimersInitialized", false);
@@ -368,10 +378,12 @@ namespace MindExpansion
             Scribe_Values.Look(ref shamePositiveToday, "ME_ShamePositiveToday", 0f);
             Scribe_Values.Look(ref corruptionPositiveToday, "ME_CorruptionPositiveToday", 0f);
             Scribe_Values.Look(ref brainwashingPositiveToday, "ME_BrainwashingPositiveToday", 0f);
+            ExposeCultivationData();
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 NormalizeLoadedState();
+                NormalizeCultivationAfterLoad();
             }
         }
 
@@ -388,7 +400,7 @@ namespace MindExpansion
             if (!IsEligible)
             {
                 if (MindExpansionEligibility.IsEligibilityDataReady(pawn)
-                    && (shame != 0f || corruption != 0f || brainwashing != 0f || lucidObserver
+                    && (shame != 0f || corruption != 0f || otherBrainwashing != 0f || lucidObserver
                         || abnormalActivity || (recentLogs != null && recentLogs.Count > 0)
                         || (experienceFollowUps != null && experienceFollowUps.Count > 0)))
                 {
@@ -460,7 +472,7 @@ namespace MindExpansion
 
         public bool SetBrainwashing(float value)
         {
-            return SetAxisInternal(MindExpansionAxis.Brainwashing, value, true, false);
+            return SetBrainwashingAbsolute(value);
         }
 
         public bool AddShame(float delta)
@@ -491,7 +503,9 @@ namespace MindExpansion
 
             shame = 0f;
             corruption = 0f;
-            brainwashing = 0f;
+            otherBrainwashing = 0f;
+            ResetCultivationState();
+            ClearCultivationEffectsAfterReset(OwnerPawn);
 
             if (oldShame != 0f)
             {
@@ -684,6 +698,11 @@ namespace MindExpansion
                 return false;
             }
 
+            if (axis == MindExpansionAxis.Brainwashing)
+            {
+                return AddToOtherBrainwashing(delta);
+            }
+
             float value = GetAxisValue(axis);
             if (delta > 0f)
             {
@@ -731,8 +750,7 @@ namespace MindExpansion
                     corruption = clamped;
                     break;
                 case MindExpansionAxis.Brainwashing:
-                    brainwashing = clamped;
-                    break;
+                    return SetBrainwashingAbsolute(clamped);
                 default:
                     return false;
             }
@@ -855,11 +873,12 @@ namespace MindExpansion
                     float amount = rate * (elapsedTicks / MindExpansionRules.TicksPerDay);
                     if (amount > 0f)
                     {
-                        SetAxisInternal(MindExpansionAxis.Brainwashing, Brainwashing - amount, false, false);
+                        DecayOtherBrainwashing(amount);
                     }
                 }
             }
 
+            ApplyCultivationSlowUpdate(elapsedTicks);
             SyncEffectiveLucid();
         }
 
@@ -1497,16 +1516,25 @@ namespace MindExpansion
                 shameBefore + shameDelta, MindExpansionRules.MinAxis, MindExpansionRules.MaxAxis);
             float corruptionTarget = Mathf.Clamp(
                 corruptionBefore + corruptionDelta, MindExpansionRules.MinAxis, MindExpansionRules.MaxAxis);
-            float brainwashingTarget = Mathf.Clamp(
-                brainwashingBefore + brainwashingDelta, MindExpansionRules.MinAxis, MindExpansionRules.MaxAxis);
+            float otherBrainwashingBefore = otherBrainwashing;
+            float otherBrainwashingTarget = Mathf.Clamp(
+                otherBrainwashingBefore + brainwashingDelta,
+                MindExpansionRules.MinAxis,
+                MindExpansionRules.MaxAxis);
+            float brainwashingTarget = MindExpansionCultivationTuning.TotalBrainwashing(
+                otherBrainwashingTarget,
+                cultivationFloating,
+                cultivationSediment);
 
             float actualShame = shameTarget - shameBefore;
             float actualCorruption = corruptionTarget - corruptionBefore;
             float actualBrainwashing = brainwashingTarget - brainwashingBefore;
+            float appliedOtherBrainwashing = otherBrainwashingTarget - otherBrainwashingBefore;
 
             float nextShamePositiveToday = baseShameToday + (actualShame > 0f ? actualShame : 0f);
             float nextCorruptionPositiveToday = baseCorruptionToday + (actualCorruption > 0f ? actualCorruption : 0f);
-            float nextBrainwashingPositiveToday = baseBrainwashingToday + (actualBrainwashing > 0f ? actualBrainwashing : 0f);
+            float nextBrainwashingPositiveToday = baseBrainwashingToday
+                + (appliedOtherBrainwashing > 0f ? appliedOtherBrainwashing : 0f);
 
             int memoryStage = 0;
             string thoughtDefName = MindExpansionExperienceRules.SelectMemoryDefName(
@@ -1603,7 +1631,7 @@ namespace MindExpansion
                 brainwashingPositiveToday = nextBrainwashingPositiveToday;
                 shame = shameTarget;
                 corruption = corruptionTarget;
-                brainwashing = brainwashingTarget;
+                otherBrainwashing = otherBrainwashingTarget;
 
                 recentExperience.Add(experienceRecord);
                 recordAdded = true;
@@ -1620,7 +1648,7 @@ namespace MindExpansion
             {
                 shame = shameBefore;
                 corruption = corruptionBefore;
-                brainwashing = brainwashingBefore;
+                otherBrainwashing = otherBrainwashingBefore;
                 experienceDayStamp = previousDayStamp;
                 shamePositiveToday = previousShamePositiveToday;
                 corruptionPositiveToday = previousCorruptionPositiveToday;
@@ -2509,7 +2537,8 @@ namespace MindExpansion
         {
             shame = 0f;
             corruption = 0f;
-            brainwashing = 0f;
+            otherBrainwashing = 0f;
+            ResetCultivationState();
             lucidObserver = false;
             abnormalActivity = false;
 
@@ -2577,7 +2606,7 @@ namespace MindExpansion
         {
             shame = MindExpansionRules.SanitizeAxis(shame);
             corruption = MindExpansionRules.SanitizeAxis(corruption);
-            brainwashing = MindExpansionRules.SanitizeAxis(brainwashing);
+            otherBrainwashing = MindExpansionRules.SanitizeAxis(otherBrainwashing);
 
             if (ownedWaitJobId < 0)
             {

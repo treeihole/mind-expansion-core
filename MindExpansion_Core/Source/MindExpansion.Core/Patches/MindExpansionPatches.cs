@@ -194,11 +194,6 @@ namespace MindExpansion.Patches
                 return;
             }
 
-            if (!MindExpansionBehaviorRules.IsNormalIdleContext(pawn))
-            {
-                return;
-            }
-
             Comp_MindExpansion comp = pawn.GetComp<Comp_MindExpansion>();
             if (comp == null || !comp.IsEligible)
             {
@@ -207,14 +202,20 @@ namespace MindExpansion.Patches
 
             JoyKindDef joyKind = __instance.def.joyKind;
             bool privateRoomGiver = __instance is JoyGiver_InPrivateRoom;
-            if (joyKind != JoyKindDefOf.Social
-                && joyKind != JoyKindDefOf.Meditative
-                && !privateRoomGiver)
+            float factor = 1f;
+            if (MindExpansionBehaviorRules.IsNormalIdleContext(pawn)
+                && (joyKind == JoyKindDefOf.Social
+                    || joyKind == JoyKindDefOf.Meditative
+                    || privateRoomGiver))
             {
-                return;
+                factor = MindExpansionBehaviorRules.GetJoyFactor(comp, joyKind, privateRoomGiver);
             }
-
-            float factor = MindExpansionBehaviorRules.GetJoyFactor(comp, joyKind, privateRoomGiver);
+            // R1 migration: old Erosion's social joy weight applies to any already-positive
+            // social giver; legacy Core idle/scenario filtering above remains unchanged.
+            if (joyKind == JoyKindDefOf.Social)
+            {
+                factor *= comp.GetCultivationSocialJoyFactor();
+            }
             if (factor != 1f)
             {
                 __result *= factor;

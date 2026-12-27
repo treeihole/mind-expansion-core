@@ -156,7 +156,7 @@
   <ME_UI_NoMemories>No short-lived thoughts from recent experiences</ME_UI_NoMemories>
   <ME_UI_MemoryLine>{0}  {1}  {2} days left</ME_UI_MemoryLine>
   <ME_UI_GuideState>Brainwashing state: {0}</ME_UI_GuideState>
-  <ME_UI_GuideContacts>Brainwashing contacts: {0}</ME_UI_GuideContacts>
+  <ME_UI_GuideContacts>Guides (last 5d): {0}</ME_UI_GuideContacts>
   <ME_UI_WitnessContacts>Recent witnesses: {0}</ME_UI_WitnessContacts>
   <ME_UI_ExperienceCount>Recorded experiences: {0}</ME_UI_ExperienceCount>
   <ME_Guidance_None>Not brainwashed</ME_Guidance_None>

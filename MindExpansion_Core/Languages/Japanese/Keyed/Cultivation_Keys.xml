@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ME_R1_Def_Sediment_Label>深い洗脳沈着</ME_R1_Def_Sediment_Label>
+  <ME_R1_Def_Sediment_Desc>繰り返し導かれるうちに意識の奥へ残った沈着。揺らぎは自然に薄れますが、沈着は消えません。認知清創、バイオスカルプターポッド、または通電した睡眠加速装置でのみ減らせます。</ME_R1_Def_Sediment_Desc>
+  <ME_R1_Def_InductionEcho_Label>誘導帯域の残響</ME_R1_Def_InductionEcho_Label>
+  <ME_R1_Def_InductionEcho_Desc>最近、精神波や放射装置の場で深化誘導を受けたため、鎮静の心地よさが一時的に強まり、低語の痛みが奇妙な安らぎへ変わります。</ME_R1_Def_InductionEcho_Desc>
+  <ME_R1_Def_Recovery_Label>認知清創後の回復</ME_R1_Def_Recovery_Label>
+  <ME_R1_Def_Recovery_Desc>深い認知清創を受けた直後の回復期です。神経回路が再調整されている間、思考と動作がやや鈍くなります。</ME_R1_Def_Recovery_Desc>
+  <ME_R1_Def_EchoMechanicalFocus_Label>洗脳影響：機械的集中</ME_R1_Def_EchoMechanicalFocus_Label>
+  <ME_R1_Def_EchoMechanicalFocus_Desc>慣れた拍子で作業は速くなりますが、出来上がった物は輝きを失いやすくなります。沈着が深い間だけ働きます。</ME_R1_Def_EchoMechanicalFocus_Desc>
+  <ME_R1_Def_EchoSocialDetachment_Label>洗脳影響：社交からの離脱</ME_R1_Def_EchoSocialDetachment_Label>
+  <ME_R1_Def_EchoSocialDetachment_Desc>世間話への関心が薄れ、静かに独りでいることを好むようになります。浅い段階でも現れることがあります。</ME_R1_Def_EchoSocialDetachment_Desc>
+  <ME_R1_Def_EchoFrequencyAffinity_Label>洗脳影響：帯域親和</ME_R1_Def_EchoFrequencyAffinity_Label>
+  <ME_R1_Def_EchoFrequencyAffinity_Desc>精神波に共振しやすくなり、精神感受性が上がります。沈着が深い間だけ働きます。</ME_R1_Def_EchoFrequencyAffinity_Desc>
+  <ME_R1_Def_EchoShallowRest_Label>洗脳影響：浅眠の余韻</ME_R1_Def_EchoShallowRest_Label>
+  <ME_R1_Def_EchoShallowRest_Desc>浅い律動の中で休養は早く回復しますが、新しい知識を学ぶ効率は下がります。沈着が深い間だけ働きます。</ME_R1_Def_EchoShallowRest_Desc>
+  <ME_R1_Def_EchoBriefTrance_Label>洗脳影響：一瞬の放心</ME_R1_Def_EchoBriefTrance_Label>
+  <ME_R1_Def_EchoBriefTrance_Desc>もう消えた残響に耳を澄ますように時おりぼんやりしてしまい、移動と手作業がわずかに遅くなります。沈着が深い間だけ働きます。</ME_R1_Def_EchoBriefTrance_Desc>
+  <ME_R1_Def_EchoSelflessLabor_Label>洗脳影響：無我の作業状態</ME_R1_Def_EchoSelflessLabor_Label>
+  <ME_R1_Def_EchoSelflessLabor_Desc>痛みや退屈が遠のき娯楽を求めなくなりますが、新しい技能をほとんど学ばなくなります。沈着が深い間だけ働きます。</ME_R1_Def_EchoSelflessLabor_Desc>
+
+  <ME_R1_Job_Soothe>TargetAを穏やかに宥めています。</ME_R1_Job_Soothe>
+  <ME_R1_Job_Induce>TargetAへ深化誘導を行っています。</ME_R1_Job_Induce>
+  <ME_R1_Job_Tune>TargetAの帯域を調整しています。</ME_R1_Job_Tune>
+  <ME_R1_Recipe_Debridement_Label>深い認知清創処置</ME_R1_Recipe_Debridement_Label>
+  <ME_R1_Recipe_Debridement_Desc>強い神経の鎮静と薬で頑固な沈着を取り除きます。実際にある沈着を最大30点除去でき、医学7・医薬4・麻酔が必要で、術後2日は思考と動作が鈍ります。沈着5以上から行えます。</ME_R1_Recipe_Debridement_Desc>
+  <ME_R1_Recipe_Debridement_Job>深い認知清創処置を行っています。</ME_R1_Recipe_Debridement_Job>
+  <ME_R1_Biosculpter_Label>精神沈着の除去</ME_R1_Biosculpter_Label>
+  <ME_R1_Biosculpter_Desc>数日間の生体ゲルによる神経再形成を行い、完了時に実際にある沈着を最大35点取り除きます。</ME_R1_Biosculpter_Desc>
+
+  <ME_R1_Thought_Induction_Label_0>慰めの帯域へ沈む</ME_R1_Thought_Induction_Label_0>
+  <ME_R1_Thought_Induction_Desc_0>温かな囁きに身を任せて力を抜くと、心地よさはいつもより濃く、消えにくい残響が少し残る。</ME_R1_Thought_Induction_Desc_0>
+  <ME_R1_Thought_Induction_Label_1>低い低語に従う</ME_R1_Thought_Induction_Label_1>
+  <ME_R1_Thought_Induction_Desc_1>囁きに抗うのをやめ、導かれるままにその拍を聴くと、苛立ちは奇妙な静けさへ変わった。</ME_R1_Thought_Induction_Desc_1>
+  <ME_R1_Thought_Induction_Label_2>中程度の低語に従う</ME_R1_Thought_Induction_Label_2>
+  <ME_R1_Thought_Induction_Desc_2>神経を苛つかせた雑音が整った拍へと整理されていく。抵抗が消えれば、あとは安らぎだけが残る。</ME_R1_Thought_Induction_Desc_2>
+  <ME_R1_Thought_Induction_Label_3>高い低語に従う</ME_R1_Thought_Induction_Label_3>
+  <ME_R1_Thought_Induction_Desc_3>耳を裂く叫びも導きの下では秩序になる。抗うのをやめると、心は驚くほど静かになった。</ME_R1_Thought_Induction_Desc_3>
+  <ME_R1_Thought_Induction_Label_4>極度の低語に従う</ME_R1_Thought_Induction_Label_4>
+  <ME_R1_Thought_Induction_Desc_4>狂騒の中で抵抗を手放した。すべての鋭さが冷たい安らぎへと平らにされていく。</ME_R1_Thought_Induction_Desc_4>
+  <ME_R1_Thought_Induction_Label_5>放射装置の帯域に浸る</ME_R1_Thought_Induction_Label_5>
+  <ME_R1_Thought_Induction_Desc_5>導きのおかげで放射装置の唸りが耳に馴染む。この安定の中で、ただ仕事を続けていたい。</ME_R1_Thought_Induction_Desc_5>
+  <ME_R1_Thought_Overclock_Label_0>過負荷放射装置の余韻</ME_R1_Thought_Overclock_Label_0>
+  <ME_R1_Thought_Overclock_Desc_0>過負荷の帯域は触れられそうなほど濃密で、思考がふわりと沈んでいく。</ME_R1_Thought_Overclock_Desc_0>
+  <ME_R1_Thought_Attachment_Label_0>そばにいると気楽</ME_R1_Thought_Attachment_Label_0>
+  <ME_R1_Thought_Attachment_Desc_0>近くにいる人と気楽に言葉を交わすだけで、少し気持ちが軽くなる。</ME_R1_Thought_Attachment_Desc_0>
+  <ME_R1_Thought_Attachment_Label_1>慣れた人がそばにいる</ME_R1_Thought_Attachment_Label_1>
+  <ME_R1_Thought_Attachment_Desc_1>あの人が近くにいると思うだけで心が少し落ち着く。何でも一人で決めなくていい気がする。</ME_R1_Thought_Attachment_Desc_1>
+  <ME_R1_Thought_Attachment_Label_2>胸が少し空いた気がする</ME_R1_Thought_Attachment_Label_2>
+  <ME_R1_Thought_Attachment_Desc_2>慣れた人が近くにいないと、少し静かすぎる気がする。考えもどこか落ち着かない。</ME_R1_Thought_Attachment_Desc_2>
+  <ME_R1_Thought_Attachment_Label_3>そばにまだ慣れた人がいる</ME_R1_Thought_Attachment_Label_3>
+  <ME_R1_Thought_Attachment_Desc_3>そばにいてくれる人のおかげで心は落ち着いている。けれど胸の一か所は、やはり空いたままだ。</ME_R1_Thought_Attachment_Desc_3>
+  <ME_R1_Thought_Attachment_Label_4>慣れた顔を見られて安心した</ME_R1_Thought_Attachment_Label_4>
+  <ME_R1_Thought_Attachment_Desc_4>慣れた顔が戻ってきたのを見て、肩の力がふっと抜けた。</ME_R1_Thought_Attachment_Desc_4>
+  <ME_R1_Thought_Attachment_Label_5>慣れた気配の中でとても穏やか</ME_R1_Thought_Attachment_Label_5>
+  <ME_R1_Thought_Attachment_Desc_5>あの慣れた気配が近くにあるだけで、迷うことさえ忘れてしまう。すべてが自然に収まる気がする。</ME_R1_Thought_Attachment_Desc_5>
+  <ME_R1_Thought_Attachment_Label_6>ぽっかり空いた場所</ME_R1_Thought_Attachment_Label_6>
+  <ME_R1_Thought_Attachment_Desc_6>理由はうまく言えないけれど、何かが足りない気がする。こういう時は、あの人に聞けばよかったのに。</ME_R1_Thought_Attachment_Desc_6>
+  <ME_R1_Thought_Attachment_Label_7>張りつめていた気持ちがほどけた</ME_R1_Thought_Attachment_Label_7>
+  <ME_R1_Thought_Attachment_Desc_7>漠然とした不安がようやくほどけた。今日もまた、安心して過ごせそうだ。</ME_R1_Thought_Attachment_Desc_7>
+
+  <ME_R1_UI_Cultivation>揺らぎ {0}・沈着 {1}・段階 {2}/4。揺らぎは自然に薄れますが、能動的な誘導と過負荷は沈着を残し、治療が必要です。</ME_R1_UI_Cultivation>
+  <ME_R1_Sediment_Tier1>初沈</ME_R1_Sediment_Tier1>
+  <ME_R1_Sediment_Tier2>漸深</ME_R1_Sediment_Tier2>
+  <ME_R1_Sediment_Tier3>深耕</ME_R1_Sediment_Tier3>
+  <ME_R1_Sediment_Tier4>深固</ME_R1_Sediment_Tier4>
+  <ME_R1_Sediment_LegacyHeld>旧記録保持</ME_R1_Sediment_LegacyHeld>
+  <ME_R1_Sediment_LegacyHeldTip>保持された旧版沈着記録（元の深刻度 {0}）。自動移行が保留中のため状態のみ保持され、新たな能力補正は適用されません。</ME_R1_Sediment_LegacyHeldTip>
+  <ME_R1_Sediment_Tip>沈着 {0}、現在の揺らぎ {1}。この段階の品質低下率 {2}、社交意欲倍率 {3}。作業速度・品質低下とその他の身体的効果は沈着が深い場合のみ働きます。治療は実際にある沈着だけを取り除きます。</ME_R1_Sediment_Tip>
+  <ME_R1_Emanator_Inspect>放射装置モード：{0}</ME_R1_Emanator_Inspect>
+  <ME_R1_Emanator_ModeOverclock>過負荷（600 W）</ME_R1_Emanator_ModeOverclock>
+  <ME_R1_Emanator_ModeNormal>通常（200 W）</ME_R1_Emanator_ModeNormal>
+  <ME_R1_Emanator_Overclock>過負荷運転を切り替え</ME_R1_Emanator_Overclock>
+  <ME_R1_Emanator_OverclockDesc>通常運転は揺らぎをゆっくり高めます。過負荷では消費電力が600 Wになり、揺らぎがより速く高まり、揺らぎ50以上の間は沈着がゆっくり積もります。継続して給電され、範囲内にいる時間だけが寄与します。</ME_R1_Emanator_OverclockDesc>
+  <ME_R1_Float_SootheCD>{0}：穏やかな宥めは冷却中（{1}時間）</ME_R1_Float_SootheCD>
+  <ME_R1_Float_Soothe>{0}を穏やかに宥める</ME_R1_Float_Soothe>
+  <ME_R1_Float_InduceCD>{0}：深化誘導は冷却中（{1}時間）</ME_R1_Float_InduceCD>
+  <ME_R1_Float_Induce>{0}へ深化誘導（揺らぎを高め、沈着を残します）</ME_R1_Float_Induce>
+  <ME_R1_Float_TuneEmanator>放射装置の帯域を同調し、範囲内の仲間へ誘導（沈着の危険）</ME_R1_Float_TuneEmanator>
+  <ME_R1_Msg_PoolTriggered>{0}は「{1}」の影響を受けています。</ME_R1_Msg_PoolTriggered>
+  <ME_R1_Msg_BiosculpterCleared>{0}は精神沈着の除去周期を終え、沈着が{1}点減りました。</ME_R1_Msg_BiosculpterCleared>
+  <ME_R1_Msg_DebridementCleared>{0}は認知清創を終え、沈着が{1}点減りました。</ME_R1_Msg_DebridementCleared>
+  <ME_R1_Msg_SootheDone>{0}は{1}を穏やかに宥めました：揺らぎが{2}低下（社交効率 {3}）。</ME_R1_Msg_SootheDone>
+  <ME_R1_Msg_InduceDone>{0}は{1}へ深化誘導：沈着が{2}増加（社交効率 {3}）。</ME_R1_Msg_InduceDone>
+
+  <ME_R1_Reason_Invalid>要求が無効です。</ME_R1_Reason_Invalid>
+  <ME_R1_Reason_Ineligible>対象が成人と意識の資格を満たしません。</ME_R1_Reason_Ineligible>
+  <ME_R1_Reason_Duplicate>この動作は清算済みのため、再生を飛ばしました。</ME_R1_Reason_Duplicate>
+  <ME_R1_Reason_Frozen>受動的な意識育成は封存または停止中です。</ME_R1_Reason_Frozen>
+  <ME_R1_Reason_Dormant>このセーブは旧コア設定を引き継いでおり、一般的な意識育成は自動では有効化されていません。</ME_R1_Reason_Dormant>
+  <ME_R1_Reason_TuneDevice>放射装置の同調を、実際の装置状況に基づいて清算しました。</ME_R1_Reason_TuneDevice>
+  <ME_R1_Reason_TuneDeviceSource>放射装置の出所を確認できません。同じマップにあり、実際に給電され、対象を範囲に収める実在の放射装置である必要があります。</ME_R1_Reason_TuneDeviceSource>
+  <ME_R1_Reason_Cooldown>方向性のある介入はまだ冷却中です。</ME_R1_Reason_Cooldown>
+  <ME_R1_Reason_NotInContext>該当する精神波や放射装置の状況がありません。</ME_R1_Reason_NotInContext>
+  <ME_R1_Reason_Soothe>穏やかな宥めを清算しました。</ME_R1_Reason_Soothe>
+  <ME_R1_Reason_Induce>深化誘導を清算しました。</ME_R1_Reason_Induce>
+  <ME_R1_Reason_GuidedExposure>明示的な導きの接触を、対象の感受性で一度だけ清算しました。</ME_R1_Reason_GuidedExposure>
+  <ME_R1_Reason_NoSediment>取り除ける沈着がありません。</ME_R1_Reason_NoSediment>
+  <ME_R1_Reason_Cleared>実際にある沈着の分だけ取り除きました。</ME_R1_Reason_Cleared>
+  <ME_R1_Legacy_MissingField>旧帳簿に揺らぎ・沈着・同期の項目がなく、自動変換を保留しました。</ME_R1_Legacy_MissingField>
+  <ME_R1_Legacy_Invalid>旧帳簿に非有限または範囲外の値があり、自動変換を保留しました。</ME_R1_Legacy_Invalid>
+  <ME_R1_Legacy_Saturated>旧合計が100に達しており、切り捨てられた履歴は復元できないため自動変換を保留しました。</ME_R1_Legacy_Saturated>
+  <ME_R1_Legacy_SyncMismatch>旧最終同期値が揺らぎと沈着の和と等しくないため自動変換を保留しました。</ME_R1_Legacy_SyncMismatch>
+  <ME_R1_Legacy_TotalBelowParts>旧合計が揺らぎと沈着の和を下回るため自動変換を保留しました。</ME_R1_Legacy_TotalBelowParts>
+  <ME_R1_Legacy_Consistent>旧帳簿の証拠は一致し、一度だけ引き継ぎました。</ME_R1_Legacy_Consistent>
+  <ME_R1_Legacy_InvalidRequest>引き継ぎに識別子がなく、または対象の資格がありません。</ME_R1_Legacy_InvalidRequest>
+  <ME_R1_Legacy_AlreadyImported>旧帳簿は引き継ぎ済みのため、再度取り込みません。</ME_R1_Legacy_AlreadyImported>
+  <ME_R1_Legacy_NoSourceEvidence>確認できる旧《侵蝕》由来の証拠がないため、引き継ぎは行わず、既存の帳簿も変更していません。</ME_R1_Legacy_NoSourceEvidence>
+</LanguageData>

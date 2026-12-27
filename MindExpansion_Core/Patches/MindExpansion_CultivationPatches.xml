@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Human"]/recipes/li[text()="ME_Erosion_Recipe_CognitiveDebridement"]</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Human"]/recipes</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Human"]</xpath>
+        <value><recipes><li>ME_Erosion_Recipe_CognitiveDebridement</li></recipes></value>
+      </nomatch>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Human"]/recipes</xpath>
+        <value><li>ME_Erosion_Recipe_CognitiveDebridement</li></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="PsychicEmanator"]/comps/li[@Class="MindExpansion.CompProperties_EmanatorCultivation"]</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="PsychicEmanator"]/comps</xpath>
+      <value><li Class="MindExpansion.CompProperties_EmanatorCultivation" /></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BiosculpterPod"]/comps</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="BiosculpterPod"]/comps/li[compClass="MindExpansion.CompBiosculpterPod_ClearSedimentCycle"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="BiosculpterPod"]/comps</xpath>
+        <value>
+          <li Class="MindExpansion.CompProperties_BiosculpterClearSediment">
+            <compClass>MindExpansion.CompBiosculpterPod_ClearSedimentCycle</compClass>
+            <key>me_clear_sediment</key>
+            <label>Mind Sediment Cleansing</label>
+            <description>A multi-day biogel neural reshaping cycle that removes up to 35 points of actual sediment upon completion.</description>
+            <iconPath>UI/Gizmos/BiosculpterCycleHealing</iconPath>
+            <durationDays>5</durationDays>
+            <operatingColor>(0.52, 0.86, 0.96)</operatingColor>
+            <extraRequiredIngredients><MedicineIndustrial>2</MedicineIndustrial></extraRequiredIngredients>
+            <sedimentToClear>35</sedimentToClear>
+          </li>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

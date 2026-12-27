@@ -254,6 +254,7 @@ namespace MindExpansion
             {
                 LocalizeOwnDefLabels();
                 AddToHumanlikeDefinitions();
+                MindExpansionCultivationLocalization.Apply();
             }
             catch (Exception ex)
             {
@@ -268,6 +269,7 @@ namespace MindExpansion
             {
                 Harmony harmony = new Harmony("xp.mindexpansion.core");
                 harmony.PatchAll(Assembly.GetExecutingAssembly());
+                MindExpansionCultivationLocalization.CheckConsumerCompatibility();
 
                 // RJW hooks are attached through runtime reflection only when the RJW mod
                 // is actually loaded. A missing RJW never blocks Core startup.

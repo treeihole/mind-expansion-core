@@ -60,7 +60,7 @@ namespace MindExpansion
         }
     }
 
-    public static class MindExpansionApi
+    public static partial class MindExpansionApi
     {
         public static bool IsEligible(Pawn pawn)
         {

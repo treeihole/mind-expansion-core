@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>ME_Erosion_Recipe_CognitiveDebridement</defName>
+    <label>Deep Cognitive Debridement</label>
+    <description>Intensive neural soothing and medication strip away stubborn sediment: removes up to 30 points of actual sediment, requiring Medicine 7, 4 medicine, and anesthesia, followed by two days of sluggish recovery. Available at sediment 5 or above.</description>
+    <workerClass>MindExpansion.Recipe_CognitiveDebridement</workerClass>
+    <jobString>performing deep cognitive debridement.</jobString>
+    <workAmount>3200</workAmount>
+    <anesthetize>true</anesthetize>
+    <dontShowIfAnyIngredientMissing>false</dontShowIfAnyIngredientMissing>
+    <skillRequirements><Medicine>7</Medicine></skillRequirements>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories></fixedIngredientFilter>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ME_R1_Def_Sediment_Label>Deep Brainwashing Sediment</ME_R1_Def_Sediment_Label>
+  <ME_R1_Def_Sediment_Desc>Stubborn sediment left deep in the mind by repeated guidance. Floating fades on its own, but sediment does not; it can only be reduced through cognitive debridement, a biosculpter cycle, or powered sleep acceleration.</ME_R1_Def_Sediment_Desc>
+  <ME_R1_Def_InductionEcho_Label>Induction Band Echo</ME_R1_Def_InductionEcho_Label>
+  <ME_R1_Def_InductionEcho_Desc>Recent deepening induction during a psychic wave or emanator field temporarily intensifies soothing comfort, or translates a drone's sting into an odd calm.</ME_R1_Def_InductionEcho_Desc>
+  <ME_R1_Def_Recovery_Label>Post-Debridement Recovery</ME_R1_Def_Recovery_Label>
+  <ME_R1_Def_Recovery_Desc>A brief recovery period after deep cognitive debridement. Neural pathways are still recalibrating, leaving thought and movement slightly sluggish.</ME_R1_Def_Recovery_Desc>
+  <ME_R1_Def_EchoMechanicalFocus_Label>Brainwashing Effect: Mechanical Focus</ME_R1_Def_EchoMechanicalFocus_Label>
+  <ME_R1_Def_EchoMechanicalFocus_Desc>Hands fall into a practiced rhythm and work moves faster, though finished items more easily lose their spark. Active only while sediment is deep.</ME_R1_Def_EchoMechanicalFocus_Desc>
+  <ME_R1_Def_EchoSocialDetachment_Label>Brainwashing Effect: Social Detachment</ME_R1_Def_EchoSocialDetachment_Label>
+  <ME_R1_Def_EchoSocialDetachment_Desc>Interest in small talk fades and quiet solitude feels preferable. Can also appear at shallow sediment levels.</ME_R1_Def_EchoSocialDetachment_Desc>
+  <ME_R1_Def_EchoFrequencyAffinity_Label>Brainwashing Effect: Frequency Affinity</ME_R1_Def_EchoFrequencyAffinity_Label>
+  <ME_R1_Def_EchoFrequencyAffinity_Desc>Resonance with psychic waves comes more easily and psychic sensitivity rises. Active only while sediment is deep.</ME_R1_Def_EchoFrequencyAffinity_Desc>
+  <ME_R1_Def_EchoShallowRest_Label>Brainwashing Effect: Shallow Rest</ME_R1_Def_EchoShallowRest_Label>
+  <ME_R1_Def_EchoShallowRest_Desc>Rest recovers faster in a shallow rhythm, while learning new skills becomes less efficient. Active only while sediment is deep.</ME_R1_Def_EchoShallowRest_Desc>
+  <ME_R1_Def_EchoBriefTrance_Label>Brainwashing Effect: Brief Trance</ME_R1_Def_EchoBriefTrance_Label>
+  <ME_R1_Def_EchoBriefTrance_Desc>Brief moments of staring blankly as if listening to an echo already gone; movement and manipulation slow slightly. Active only while sediment is deep.</ME_R1_Def_EchoBriefTrance_Desc>
+  <ME_R1_Def_EchoSelflessLabor_Label>Brainwashing Effect: Selfless Labor</ME_R1_Def_EchoSelflessLabor_Label>
+  <ME_R1_Def_EchoSelflessLabor_Desc>Pain and tedium feel distant and there is little urge for recreation, yet learning new skills almost stops. Active only while sediment is deep.</ME_R1_Def_EchoSelflessLabor_Desc>
+
+  <ME_R1_Job_Soothe>soothing TargetA calmly.</ME_R1_Job_Soothe>
+  <ME_R1_Job_Induce>deepening induction on TargetA.</ME_R1_Job_Induce>
+  <ME_R1_Job_Tune>tuning TargetA's frequency band.</ME_R1_Job_Tune>
+  <ME_R1_Recipe_Debridement_Label>Deep Cognitive Debridement</ME_R1_Recipe_Debridement_Label>
+  <ME_R1_Recipe_Debridement_Desc>Intensive neural soothing and medication strip away stubborn sediment: removes up to 30 points of actual sediment, requiring Medicine 7, 4 medicine, and anesthesia, followed by two days of sluggish recovery. Available at sediment 5 or above.</ME_R1_Recipe_Debridement_Desc>
+  <ME_R1_Recipe_Debridement_Job>performing deep cognitive debridement.</ME_R1_Recipe_Debridement_Job>
+  <ME_R1_Biosculpter_Label>Mind Sediment Cleansing</ME_R1_Biosculpter_Label>
+  <ME_R1_Biosculpter_Desc>A multi-day biogel neural reshaping cycle that removes up to 35 points of actual sediment upon completion.</ME_R1_Biosculpter_Desc>
+
+  <ME_R1_Thought_Induction_Label_0>Sinking into a soothing band</ME_R1_Thought_Induction_Label_0>
+  <ME_R1_Thought_Induction_Desc_0>Letting go along with that warm whisper brings a richer pleasure than usual, yet a faint echo lingers behind.</ME_R1_Thought_Induction_Desc_0>
+  <ME_R1_Thought_Induction_Label_1>Yielding to a low drone</ME_R1_Thought_Induction_Label_1>
+  <ME_R1_Thought_Induction_Desc_1>I stopped fighting the whisper. Following its rhythm under guidance turned irritation into an odd calm.</ME_R1_Thought_Induction_Desc_1>
+  <ME_R1_Thought_Induction_Label_2>Yielding to a medium drone</ME_R1_Thought_Induction_Label_2>
+  <ME_R1_Thought_Induction_Desc_2>The grating noise settled into an even beat. Once the resistance faded, only quiet steadiness remained.</ME_R1_Thought_Induction_Desc_2>
+  <ME_R1_Thought_Induction_Label_3>Yielding to a high drone</ME_R1_Thought_Induction_Label_3>
+  <ME_R1_Thought_Induction_Desc_3>The piercing shriek fell into order under guidance. Once I stopped struggling, my mind went startlingly still.</ME_R1_Thought_Induction_Desc_3>
+  <ME_R1_Thought_Induction_Label_4>Yielding to an extreme drone</ME_R1_Thought_Induction_Label_4>
+  <ME_R1_Thought_Induction_Desc_4>I gave up resisting in the middle of the storm. Every sharp edge flattened into cold repose.</ME_R1_Thought_Induction_Desc_4>
+  <ME_R1_Thought_Induction_Label_5>Immersed in an emanator band</ME_R1_Thought_Induction_Label_5>
+  <ME_R1_Thought_Induction_Desc_5>Under guidance the emanator's hum feels effortless to lean into. I just want to keep working within this calm.</ME_R1_Thought_Induction_Desc_5>
+  <ME_R1_Thought_Overclock_Label_0>Overclocked emanator afterglow</ME_R1_Thought_Overclock_Label_0>
+  <ME_R1_Thought_Overclock_Desc_0>The overclocked band feels thick enough to touch, and my thoughts drift softly downward.</ME_R1_Thought_Overclock_Desc_0>
+  <ME_R1_Thought_Attachment_Label_0>Easy to be around</ME_R1_Thought_Attachment_Label_0>
+  <ME_R1_Thought_Attachment_Desc_0>Talking with someone familiar nearby makes the day feel a little lighter.</ME_R1_Thought_Attachment_Desc_0>
+  <ME_R1_Thought_Attachment_Label_1>A familiar presence nearby</ME_R1_Thought_Attachment_Label_1>
+  <ME_R1_Thought_Attachment_Desc_1>Knowing that person is still around helps me feel steady; I don't have to decide everything on my own.</ME_R1_Thought_Attachment_Desc_1>
+  <ME_R1_Thought_Attachment_Label_2>A quiet sense of absence</ME_R1_Thought_Attachment_Label_2>
+  <ME_R1_Thought_Attachment_Desc_2>It feels a bit too quiet without someone familiar around, and my thoughts wander more easily.</ME_R1_Thought_Attachment_Desc_2>
+  <ME_R1_Thought_Attachment_Label_3>Someone familiar is still here</ME_R1_Thought_Attachment_Label_3>
+  <ME_R1_Thought_Attachment_Desc_3>Having someone familiar nearby still keeps me grounded, though a spot inside still feels empty.</ME_R1_Thought_Attachment_Desc_3>
+  <ME_R1_Thought_Attachment_Label_4>Good to see a familiar face</ME_R1_Thought_Attachment_Label_4>
+  <ME_R1_Thought_Attachment_Desc_4>Seeing that familiar face back around camp makes my shoulders relax.</ME_R1_Thought_Attachment_Desc_4>
+  <ME_R1_Thought_Attachment_Label_5>Deeply at ease nearby</ME_R1_Thought_Attachment_Label_5>
+  <ME_R1_Thought_Attachment_Desc_5>With that familiar presence close by, I hardly feel the need to second-guess myself. Everything settles into place.</ME_R1_Thought_Attachment_Desc_5>
+  <ME_R1_Thought_Attachment_Label_6>An empty spot</ME_R1_Thought_Attachment_Label_6>
+  <ME_R1_Thought_Attachment_Desc_6>I can't quite put my finger on it, but something feels missing. Normally I would just ask them about things like this.</ME_R1_Thought_Attachment_Desc_6>
+  <ME_R1_Thought_Attachment_Label_7>A familiar face returned</ME_R1_Thought_Attachment_Label_7>
+  <ME_R1_Thought_Attachment_Desc_7>That vague unease has finally lifted. I can settle into the day again.</ME_R1_Thought_Attachment_Desc_7>
+
+  <ME_R1_UI_Cultivation>Floating {0} · Sediment {1} · Tier {2}/4. Floating fades on its own; active induction and overclocking can leave sediment that requires treatment.</ME_R1_UI_Cultivation>
+  <ME_R1_Sediment_Tier1>Early Deposit</ME_R1_Sediment_Tier1>
+  <ME_R1_Sediment_Tier2>Deepening</ME_R1_Sediment_Tier2>
+  <ME_R1_Sediment_Tier3>Deep Set</ME_R1_Sediment_Tier3>
+  <ME_R1_Sediment_Tier4>Hardened</ME_R1_Sediment_Tier4>
+  <ME_R1_Sediment_LegacyHeld>Legacy Held</ME_R1_Sediment_LegacyHeld>
+  <ME_R1_Sediment_LegacyHeldTip>Preserved pre-R1 sediment record (original severity {0}). Automatic conversion is held, so this entry is kept read-only without applying new stat modifiers.</ME_R1_Sediment_LegacyHeldTip>
+  <ME_R1_Sediment_Tip>Sediment {0}, current floating {1}. Tier quality-loss chance: {2}, social drive factor: {3}. Work speed, quality loss, and other bodily effects activate only at deep sediment. Treatment removes only sediment actually present.</ME_R1_Sediment_Tip>
+  <ME_R1_Emanator_Inspect>Emanator mode: {0}</ME_R1_Emanator_Inspect>
+  <ME_R1_Emanator_ModeOverclock>Overclocked (600 W)</ME_R1_Emanator_ModeOverclock>
+  <ME_R1_Emanator_ModeNormal>Normal (200 W)</ME_R1_Emanator_ModeNormal>
+  <ME_R1_Emanator_Overclock>Toggle overclock mode</ME_R1_Emanator_Overclock>
+  <ME_R1_Emanator_OverclockDesc>Normal operation slowly raises floating brainwashing. Overclocking draws 600 W, raises floating faster, and slowly deposits sediment once floating reaches 50. Only continuously powered time within range contributes.</ME_R1_Emanator_OverclockDesc>
+  <ME_R1_Float_SootheCD>{0}: calm soothing cooling down ({1} h)</ME_R1_Float_SootheCD>
+  <ME_R1_Float_Soothe>Calmly soothe {0}</ME_R1_Float_Soothe>
+  <ME_R1_Float_InduceCD>{0}: deepening induction cooling down ({1} h)</ME_R1_Float_InduceCD>
+  <ME_R1_Float_Induce>Deepen induction on {0} (raises floating and leaves sediment)</ME_R1_Float_Induce>
+  <ME_R1_Float_TuneEmanator>Tune emanator band to induce nearby colonists (sediment risk)</ME_R1_Float_TuneEmanator>
+  <ME_R1_Msg_PoolTriggered>{0} is now affected by "{1}".</ME_R1_Msg_PoolTriggered>
+  <ME_R1_Msg_BiosculpterCleared>{0} completed the mind-cleansing cycle, removing {1} sediment.</ME_R1_Msg_BiosculpterCleared>
+  <ME_R1_Msg_DebridementCleared>{0} completed cognitive debridement, removing {1} sediment.</ME_R1_Msg_DebridementCleared>
+  <ME_R1_Msg_SootheDone>{0} calmly soothed {1}: floating fell by {2} (social effectiveness {3}).</ME_R1_Msg_SootheDone>
+  <ME_R1_Msg_InduceDone>{0} deepened induction on {1}: sediment rose by {2} (social effectiveness {3}).</ME_R1_Msg_InduceDone>
+
+  <ME_R1_Reason_Invalid>Invalid request.</ME_R1_Reason_Invalid>
+  <ME_R1_Reason_Ineligible>The target does not meet the adult and mind eligibility rules.</ME_R1_Reason_Ineligible>
+  <ME_R1_Reason_Duplicate>This action was already settled; replay skipped.</ME_R1_Reason_Duplicate>
+  <ME_R1_Reason_Frozen>Passive mind cultivation is sealed or paused.</ME_R1_Reason_Frozen>
+  <ME_R1_Reason_Dormant>This save keeps legacy core settings; generic mind cultivation was not enabled automatically.</ME_R1_Reason_Dormant>
+  <ME_R1_Reason_TuneDevice>Emanator tuning settled from the actual device context.</ME_R1_Reason_TuneDevice>
+  <ME_R1_Reason_TuneDeviceSource>Emanator source could not be verified: it must be a real, powered emanator on the same map covering the target.</ME_R1_Reason_TuneDeviceSource>
+  <ME_R1_Reason_Cooldown>Directed intervention is still cooling down.</ME_R1_Reason_Cooldown>
+  <ME_R1_Reason_NotInContext>No applicable psychic wave or emanator context.</ME_R1_Reason_NotInContext>
+  <ME_R1_Reason_Soothe>Calm soothing settled.</ME_R1_Reason_Soothe>
+  <ME_R1_Reason_Induce>Deepening induction settled.</ME_R1_Reason_Induce>
+  <ME_R1_Reason_GuidedExposure>Explicitly guided contact settled once using target sensitivity.</ME_R1_Reason_GuidedExposure>
+  <ME_R1_Reason_NoSediment>No sediment is present to clear.</ME_R1_Reason_NoSediment>
+  <ME_R1_Reason_Cleared>Cleared only sediment actually present.</ME_R1_Reason_Cleared>
+  <ME_R1_Legacy_MissingField>Legacy ledger lacks floating, sediment or sync fields; automatic conversion held.</ME_R1_Legacy_MissingField>
+  <ME_R1_Legacy_Invalid>Legacy ledger has a non-finite or out-of-range value; automatic conversion held.</ME_R1_Legacy_Invalid>
+  <ME_R1_Legacy_Saturated>The legacy total reached 100; truncated history cannot be recovered, so automatic conversion is held.</ME_R1_Legacy_Saturated>
+  <ME_R1_Legacy_SyncMismatch>Legacy last-sync value does not equal floating plus sediment; automatic conversion held.</ME_R1_Legacy_SyncMismatch>
+  <ME_R1_Legacy_TotalBelowParts>Legacy total is below floating plus sediment; automatic conversion held.</ME_R1_Legacy_TotalBelowParts>
+  <ME_R1_Legacy_Consistent>Legacy evidence is consistent and was handed off exactly once.</ME_R1_Legacy_Consistent>
+  <ME_R1_Legacy_InvalidRequest>Handoff lacks an identifier or target eligibility.</ME_R1_Legacy_InvalidRequest>
+  <ME_R1_Legacy_AlreadyImported>Legacy ledger was already handed off; not imported again.</ME_R1_Legacy_AlreadyImported>
+  <ME_R1_Legacy_NoSourceEvidence>The handoff lacked verifiable legacy Erosion source evidence; it was not performed and the existing ledger was left unchanged.</ME_R1_Legacy_NoSourceEvidence>
+</LanguageData>

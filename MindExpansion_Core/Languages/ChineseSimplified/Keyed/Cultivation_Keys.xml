@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ME_R1_Def_Sediment_Label>深度洗脑沉积</ME_R1_Def_Sediment_Label>
+  <ME_R1_Def_Sediment_Desc>反复接受引导后留在意识深处的沉积。浮动会随时间退去，沉积却不会自行消退，只能通过认知清创、生物塑型仓或通电速眠装置逐步削减。</ME_R1_Def_Sediment_Desc>
+  <ME_R1_Def_InductionEcho_Label>诱导频段回响</ME_R1_Def_InductionEcho_Label>
+  <ME_R1_Def_InductionEcho_Desc>近期在心灵波或发射器光环下接受了深化诱导，暂时放大抚慰的愉悦，或将扰动的刺痛转译为奇异的安宁。</ME_R1_Def_InductionEcho_Desc>
+  <ME_R1_Def_Recovery_Label>认知清创术后恢复</ME_R1_Def_Recovery_Label>
+  <ME_R1_Def_Recovery_Desc>接受深度认知清创后的短暂恢复期。神经回路仍在重新校准，短期内思维与行动略显迟滞。</ME_R1_Def_Recovery_Desc>
+  <ME_R1_Def_EchoMechanicalFocus_Label>洗脑影响：机械专注</ME_R1_Def_EchoMechanicalFocus_Label>
+  <ME_R1_Def_EchoMechanicalFocus_Desc>动作落进熟练的节拍里，干活更快，成品却容易显得刻板粗糙。仅在深层沉积时生效。</ME_R1_Def_EchoMechanicalFocus_Desc>
+  <ME_R1_Def_EchoSocialDetachment_Label>洗脑影响：社交抽离</ME_R1_Def_EchoSocialDetachment_Label>
+  <ME_R1_Def_EchoSocialDetachment_Desc>对寒暄的兴致明显转淡，更愿意安静独处。浅层沉积时也可能出现。</ME_R1_Def_EchoSocialDetachment_Desc>
+  <ME_R1_Def_EchoFrequencyAffinity_Label>洗脑影响：频段亲和</ME_R1_Def_EchoFrequencyAffinity_Label>
+  <ME_R1_Def_EchoFrequencyAffinity_Desc>对心灵波动的感知门限暂时放宽，心灵敏感度随之上升。仅在深层沉积时生效。</ME_R1_Def_EchoFrequencyAffinity_Desc>
+  <ME_R1_Def_EchoShallowRest_Label>洗脑影响：浅眠余韵</ME_R1_Def_EchoShallowRest_Label>
+  <ME_R1_Def_EchoShallowRest_Desc>在浅层节律中更快恢复体力，但吸收新知识的效率略有下降。仅在深层沉积时生效。</ME_R1_Def_EchoShallowRest_Desc>
+  <ME_R1_Def_EchoBriefTrance_Label>洗脑影响：短暂失神</ME_R1_Def_EchoBriefTrance_Label>
+  <ME_R1_Def_EchoBriefTrance_Desc>偶发片刻的走神放空，像在倾听已经退去的回声；移动与手部动作略有放缓。仅在深层沉积时生效。</ME_R1_Def_EchoBriefTrance_Desc>
+  <ME_R1_Def_EchoSelflessLabor_Label>洗脑影响：无我工态</ME_R1_Def_EchoSelflessLabor_Label>
+  <ME_R1_Def_EchoSelflessLabor_Desc>痛觉与乏味感被推远，不再急于寻乐，却也几乎不再主动学习新技艺。仅在深层沉积时生效。</ME_R1_Def_EchoSelflessLabor_Desc>
+
+  <ME_R1_Job_Soothe>正在清醒安抚 TargetA。</ME_R1_Job_Soothe>
+  <ME_R1_Job_Induce>正在对 TargetA 进行深化诱导。</ME_R1_Job_Induce>
+  <ME_R1_Job_Tune>正在调谐 TargetA 的频段。</ME_R1_Job_Tune>
+  <ME_R1_Recipe_Debridement_Label>深度认知清创疗程</ME_R1_Recipe_Debridement_Label>
+  <ME_R1_Recipe_Debridement_Desc>通过高强度神经安抚与药物介入剥离顽固的深度沉积：最多清除 30 点实际沉积，需医学 7、4 份医药与麻醉，术后会经历 2 天昏沉恢复期。沉积达到 5 点时即可施行。</ME_R1_Recipe_Debridement_Desc>
+  <ME_R1_Recipe_Debridement_Job>正在实施深度认知清创疗程。</ME_R1_Recipe_Debridement_Job>
+  <ME_R1_Biosculpter_Label>心智去沉</ME_R1_Biosculpter_Label>
+  <ME_R1_Biosculpter_Desc>通过数日的生物凝胶神经重塑，完成后按实际沉积最多清理 35 点。</ME_R1_Biosculpter_Desc>
+
+  <ME_R1_Thought_Induction_Label_0>沉沦于抚慰频段</ME_R1_Thought_Induction_Label_0>
+  <ME_R1_Thought_Induction_Desc_0>顺着那阵温暖的低语松开防备，愉悦比平时更浓，心底却留下一缕迟迟不散的回声。</ME_R1_Thought_Induction_Desc_0>
+  <ME_R1_Thought_Induction_Label_1>顺从低频扰动</ME_R1_Thought_Induction_Label_1>
+  <ME_R1_Thought_Induction_Desc_1>不再对抗脑海里的低语，照着引导听清它的节奏后，烦躁化作了奇异的平静。</ME_R1_Thought_Induction_Desc_1>
+  <ME_R1_Thought_Induction_Label_2>顺从中频扰动</ME_R1_Thought_Induction_Label_2>
+  <ME_R1_Thought_Induction_Desc_2>原本令人焦躁的杂音被梳理成整齐的节拍，抵触退去后只剩下安稳。</ME_R1_Thought_Induction_Desc_2>
+  <ME_R1_Thought_Induction_Label_3>顺从高频扰动</ME_R1_Thought_Induction_Label_3>
+  <ME_R1_Thought_Induction_Desc_3>刺耳的尖啸在引导下化作秩序，不再挣扎之后，心头静得出奇。</ME_R1_Thought_Induction_Desc_3>
+  <ME_R1_Thought_Induction_Label_4>顺从极频扰动</ME_R1_Thought_Induction_Label_4>
+  <ME_R1_Thought_Induction_Desc_4>在狂潮里交出了抵抗，所有尖锐都被压平为一片冰冷的安宁。</ME_R1_Thought_Induction_Desc_4>
+  <ME_R1_Thought_Induction_Label_5>沉浸于发射器频段</ME_R1_Thought_Induction_Label_5>
+  <ME_R1_Thought_Induction_Desc_5>发射器的嗡鸣在引导下格外贴耳，只想顺着这份安稳继续手头的事。</ME_R1_Thought_Induction_Desc_5>
+  <ME_R1_Thought_Overclock_Label_0>超频发射器余韵</ME_R1_Thought_Overclock_Label_0>
+  <ME_R1_Thought_Overclock_Desc_0>超频的安抚波段稠密得几乎能触碰到，思绪轻飘飘地沉了下去。</ME_R1_Thought_Overclock_Desc_0>
+  <ME_R1_Thought_Attachment_Label_0>相处起来很轻松</ME_R1_Thought_Attachment_Label_0>
+  <ME_R1_Thought_Attachment_Desc_0>附近有让人放松的人，随口聊上几句，心里就轻快一些。</ME_R1_Thought_Attachment_Desc_0>
+  <ME_R1_Thought_Attachment_Label_1>熟悉的人就在身边</ME_R1_Thought_Attachment_Label_1>
+  <ME_R1_Thought_Attachment_Desc_1>知道那个人还在附近，心里就踏实不少，用不着什么事都自己拿主意。</ME_R1_Thought_Attachment_Desc_1>
+  <ME_R1_Thought_Attachment_Label_2>心里微微发空</ME_R1_Thought_Attachment_Label_2>
+  <ME_R1_Thought_Attachment_Desc_2>熟悉的人不在附近，营地显得安静过头了，思绪也总有些定不下来。</ME_R1_Thought_Attachment_Desc_2>
+  <ME_R1_Thought_Attachment_Label_3>身边还有熟悉的人</ME_R1_Thought_Attachment_Label_3>
+  <ME_R1_Thought_Attachment_Desc_3>附近还有能让人定下心来的人，只是心底仍有一处空落落的。</ME_R1_Thought_Attachment_Desc_3>
+  <ME_R1_Thought_Attachment_Label_4>见到熟悉的面孔</ME_R1_Thought_Attachment_Label_4>
+  <ME_R1_Thought_Attachment_Desc_4>看到那张熟悉的面孔回到营地，紧绷着的肩膀一下子松了下来。</ME_R1_Thought_Attachment_Desc_4>
+  <ME_R1_Thought_Attachment_Label_5>在熟悉的气息里格外安稳</ME_R1_Thought_Attachment_Label_5>
+  <ME_R1_Thought_Attachment_Desc_5>只要那道熟悉的身影还在近旁，心里就一片安宁，仿佛一切自有归处。</ME_R1_Thought_Attachment_Desc_5>
+  <ME_R1_Thought_Attachment_Label_6>心里空了一块</ME_R1_Thought_Attachment_Label_6>
+  <ME_R1_Thought_Attachment_Desc_6>说不上来为什么，总觉得少了点什么。平时这种事，问问那个人就好了。</ME_R1_Thought_Attachment_Desc_6>
+  <ME_R1_Thought_Attachment_Label_7>心里悬着的地方落了地</ME_R1_Thought_Attachment_Label_7>
+  <ME_R1_Thought_Attachment_Desc_7>那股隐约的不安终于散开了。总算又能安稳地过完今天。</ME_R1_Thought_Attachment_Desc_7>
+
+  <ME_R1_UI_Cultivation>浮动 {0} · 沉积 {1} · 沉积档位 {2}/4。浮动会自行回落；主动诱导与超频可留下沉积，沉积需治疗清除。</ME_R1_UI_Cultivation>
+  <ME_R1_Sediment_Tier1>初沉</ME_R1_Sediment_Tier1>
+  <ME_R1_Sediment_Tier2>渐深</ME_R1_Sediment_Tier2>
+  <ME_R1_Sediment_Tier3>深耕</ME_R1_Sediment_Tier3>
+  <ME_R1_Sediment_Tier4>深固</ME_R1_Sediment_Tier4>
+  <ME_R1_Sediment_LegacyHeld>旧档保留</ME_R1_Sediment_LegacyHeld>
+  <ME_R1_Sediment_LegacyHeldTip>保留的旧版沉积记录（原严重度 {0}）。因旧档自动转换已暂缓，此处仅作状态留存，暂不附加新的数值修正。</ME_R1_Sediment_LegacyHeldTip>
+  <ME_R1_Sediment_Tip>沉积 {0}，当前浮动 {1}。本档降品概率 {2}，社交意愿倍率 {3}。仅在深层沉积时影响工速、降品与其余身体感受类效果；治疗只清除实际存在的沉积。</ME_R1_Sediment_Tip>
+  <ME_R1_Emanator_Inspect>发射器模式：{0}</ME_R1_Emanator_Inspect>
+  <ME_R1_Emanator_ModeOverclock>超频（600 W）</ME_R1_Emanator_ModeOverclock>
+  <ME_R1_Emanator_ModeNormal>常规（200 W）</ME_R1_Emanator_ModeNormal>
+  <ME_R1_Emanator_Overclock>切换超频运作</ME_R1_Emanator_Overclock>
+  <ME_R1_Emanator_OverclockDesc>常规运行时缓慢推高浮动；超频时功耗升至 600 W，更快推高浮动，并在浮动达到 50 后缓慢压入沉积。只有持续供电且处于范围内的时段才会生效。</ME_R1_Emanator_OverclockDesc>
+  <ME_R1_Float_SootheCD>{0}：清醒安抚冷却中（{1} 小时）</ME_R1_Float_SootheCD>
+  <ME_R1_Float_Soothe>清醒安抚 {0}</ME_R1_Float_Soothe>
+  <ME_R1_Float_InduceCD>{0}：深化诱导冷却中（{1} 小时）</ME_R1_Float_InduceCD>
+  <ME_R1_Float_Induce>深化诱导 {0}（提高浮动并留下沉积）</ME_R1_Float_Induce>
+  <ME_R1_Float_TuneEmanator>调谐发射器频段，对范围内同伴实施诱导（有沉积风险）</ME_R1_Float_TuneEmanator>
+  <ME_R1_Msg_PoolTriggered>{0} 正受到“{1}”影响。</ME_R1_Msg_PoolTriggered>
+  <ME_R1_Msg_BiosculpterCleared>{0} 完成了心智去沉周期，清除了 {1} 点沉积。</ME_R1_Msg_BiosculpterCleared>
+  <ME_R1_Msg_DebridementCleared>{0} 完成了认知清创，清除了 {1} 点沉积。</ME_R1_Msg_DebridementCleared>
+  <ME_R1_Msg_SootheDone>{0} 清醒安抚了 {1}：浮动下降 {2}（社交效能 {3}）。</ME_R1_Msg_SootheDone>
+  <ME_R1_Msg_InduceDone>{0} 对 {1} 施加深化诱导：沉积增加 {2}（社交效能 {3}）。</ME_R1_Msg_InduceDone>
+
+  <ME_R1_Reason_Invalid>请求无效。</ME_R1_Reason_Invalid>
+  <ME_R1_Reason_Ineligible>目标不符合成年与意识资格。</ME_R1_Reason_Ineligible>
+  <ME_R1_Reason_Duplicate>此动作已结算，已跳过重放。</ME_R1_Reason_Duplicate>
+  <ME_R1_Reason_Frozen>意识被动养成处于封存或暂停状态。</ME_R1_Reason_Frozen>
+  <ME_R1_Reason_Dormant>此存档沿用旧版核心设置，通用意识养成未自动启用。</ME_R1_Reason_Dormant>
+  <ME_R1_Reason_TuneDevice>发射器调谐已按实际设备语境结算。</ME_R1_Reason_TuneDevice>
+  <ME_R1_Reason_TuneDeviceSource>发射器来源无法核验：须为同地图、实际通电、覆盖目标的真实发射器。</ME_R1_Reason_TuneDeviceSource>
+  <ME_R1_Reason_Cooldown>定向干预仍在冷却。</ME_R1_Reason_Cooldown>
+  <ME_R1_Reason_NotInContext>当前没有可用的心灵波或发射器语境。</ME_R1_Reason_NotInContext>
+  <ME_R1_Reason_Soothe>清醒安抚已结算。</ME_R1_Reason_Soothe>
+  <ME_R1_Reason_Induce>深化诱导已结算。</ME_R1_Reason_Induce>
+  <ME_R1_Reason_GuidedExposure>明确引导的接触已按目标敏感度结算。</ME_R1_Reason_GuidedExposure>
+  <ME_R1_Reason_NoSediment>没有可清除的沉积。</ME_R1_Reason_NoSediment>
+  <ME_R1_Reason_Cleared>按实际沉积完成了清除。</ME_R1_Reason_Cleared>
+  <ME_R1_Legacy_MissingField>旧账缺少浮动、沉积或同步字段，暂停自动转换。</ME_R1_Legacy_MissingField>
+  <ME_R1_Legacy_Invalid>旧账含非有限值或越界值，暂停自动转换。</ME_R1_Legacy_Invalid>
+  <ME_R1_Legacy_Saturated>旧总值已到 100，无法还原被截去的历史，暂停自动转换。</ME_R1_Legacy_Saturated>
+  <ME_R1_Legacy_SyncMismatch>旧末次同步值不等于浮动加沉积，暂停自动转换。</ME_R1_Legacy_SyncMismatch>
+  <ME_R1_Legacy_TotalBelowParts>旧总值小于浮动加沉积，暂停自动转换。</ME_R1_Legacy_TotalBelowParts>
+  <ME_R1_Legacy_Consistent>旧账证据一致，已一次性交接。</ME_R1_Legacy_Consistent>
+  <ME_R1_Legacy_InvalidRequest>交接请求缺少标识或目标不符合资格。</ME_R1_Legacy_InvalidRequest>
+  <ME_R1_Legacy_AlreadyImported>旧账已交接，本次不重复导入。</ME_R1_Legacy_AlreadyImported>
+  <ME_R1_Legacy_NoSourceEvidence>缺少可核实的旧《侵蚀》来源证据，未执行交接，既有账本未改动。</ME_R1_Legacy_NoSourceEvidence>
+</LanguageData>

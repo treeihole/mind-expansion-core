@@ -819,13 +819,22 @@ namespace MindExpansion
                 factor *= Mathf.Lerp(1f, 0.35f, avoidance);
             }
 
+            float shortGuide = 1f;
             if (guide)
             {
                 float pull = Mathf.Clamp01((comp.Brainwashing - 15f) / 45f);
-                factor *= Mathf.Lerp(1f, 1.7f, pull);
+                shortGuide = Mathf.Lerp(1f, 1.7f, pull);
             }
+            // Same-person short impression and long attachment share one bounded preference:
+            // take the stronger one, never multiply both. Other recipients keep their own factor.
+            float longAttachment = comp.GetAttachmentChitchatFactor(recipient);
+            factor *= longAttachment > 1f ? Mathf.Max(shortGuide, longAttachment) : shortGuide;
+            factor = Mathf.Clamp(factor, 0.25f, 2.2f);
 
-            return Mathf.Clamp(factor, 0.25f, 2.2f);
+            // Migrated Erosion factors stay outside the legacy Core clamp so independent
+            // sources (for example ASFR social memory 0.5 and sediment 0.6) compose as product.
+            factor *= comp.GetCultivationSocialJoyFactor();
+            return factor;
         }
     }
 }

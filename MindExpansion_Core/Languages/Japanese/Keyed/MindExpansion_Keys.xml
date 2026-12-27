@@ -156,7 +156,7 @@
   <ME_UI_NoMemories>最近の経験による一時的な思考なし</ME_UI_NoMemories>
   <ME_UI_MemoryLine>{0}　{1}　残り {2} 日</ME_UI_MemoryLine>
   <ME_UI_GuideState>洗脳状態：{0}</ME_UI_GuideState>
-  <ME_UI_GuideContacts>洗脳関係者 {0} 人</ME_UI_GuideContacts>
+  <ME_UI_GuideContacts>直近5日の導き手 {0} 人</ME_UI_GuideContacts>
   <ME_UI_WitnessContacts>最近の目撃者 {0} 人</ME_UI_WitnessContacts>
   <ME_UI_ExperienceCount>記録された経験 {0} 回</ME_UI_ExperienceCount>
   <ME_Guidance_None>未洗脳</ME_Guidance_None>
