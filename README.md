@@ -1,86 +1,31 @@
-# 意识拓展 / Mind Expansion
+# 意识拓展 0.5.0
 
-> **AI 内容标注**：Mr.G 立意发起并裁定；代码、文案、本地化与贴图主要由 AI 协作者生成，Mr.G 本人未编写代码、未绘制贴图。
->
-> **制作主力（AI 协作者）**：Astra（协调/终审）、DSH（主体编码）、Neon（测试审计/三语）、Muse（QA/归档/发布准备）。Mr.G：立意发起人，构思、需求与最终裁定。完整名单见 [CREDITS.md](CREDITS.md)；开发团队寄语由 Astra 代表全组执笔，见下文「来自开发团队的话」。许可证：[MIT](LICENSE)。
+RimWorld 1.6 / 1.7 · 公开试玩
 
-## 开发检查点 R1-R03
+成年角色会记住经历，逐渐改变对羞耻、堕落和洗脑的反应。0.5.0 将通用养成机制移入 Core。心灵波、发射器调谐、安抚、诱导和恢复都可以单独使用。短期影响会回落，长期沉积会保留更久。依恋也会随分离和重逢变化。
 
-当前源码为 Core `0.5.0-r1.c03`。心灵波、发射器调谐、安抚、诱导和恢复现在可以在 Core 中独立运行。浮动洗脑会逐渐回落，沉积可以持续更久。熟悉的人在场、远行或归来时，殖民者的心情与社交倾向也会随相处经历变化。沉积达到 65 后才会出现部分深层效果，这条分界仍在试玩。
+## 下载与安装
 
-这次更新仅提供开发源码。自行构建请参阅 [BUILDING.md](BUILDING.md)，使用独立测试环境和新档。请保留原始存档，避免混用开发版与旧版扩展。RimWorld 1.6 和 1.7 已做兼容性测试，旧档迁移、长期平衡及多 DLC 组合仍需验证。
+仅需 RimWorld 和 Harmony。Core 可独立游玩。官方 DLC 可选。RimJobWorld 联动可选，本轮没有实测该联动。
 
-## 公开 Alpha 0.4.0-alpha.3 安装包
+- [下载意识拓展 0.5.0](https://github.com/treeihole/mind-expansion-core/releases/download/0.5.0/MindExpansion-Core-0.5.0.zip)
+- [下载四模组合集](https://github.com/treeihole/mind-expansion-core/releases/download/0.5.0/MindExpansion-FourMods.zip)，已含 Core 和三个扩展
+- [Harmony 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) · [Harmony GitHub](https://github.com/pardeike/HarmonyRimWorld/releases/latest)
 
-下方下载与配套安装说明适用于已发布的 Alpha 版本。希望直接游玩的玩家请下载同一批次的附件。
-
-- **《意识拓展》Core 安装包**：[MindExpansion-Core-0.4.0-alpha.3.zip](https://github.com/treeihole/mind-expansion-core/releases/download/v0.4.0-alpha.3/MindExpansion-Core-0.4.0-alpha.3.zip)
-- **《意识拓展：石化》安装包**：[MindExpansion-Petrification-0.4.0-alpha.3.zip](https://github.com/treeihole/mind-expansion-petrification/releases/download/v0.4.0-alpha.3/MindExpansion-Petrification-0.4.0-alpha.3.zip)
-
-> ⚠️ 请下载上面 Release 的附件 zip，**不要下载 GitHub 自动生成的 `Source code (zip)`**——那是源码包，解压后是 `mind-expansion-*-main` 源码目录，放进 `Mods` 无法加载。附件解压后应得到 `MindExpansion_Core` / `MindExpansion_ASFR` 文件夹，把它们放进 RimWorld 的 `Mods` 目录。Windows 若提示「打开这些文件可能对你的计算机有害」，那是网络下载文件的常规警告，确认来源为本仓库后点「确定」即可。
->
-> 反馈请使用 [GitHub Issues](https://github.com/treeihole/mind-expansion-core/issues)，附日志前请隐去个人信息。
-
-## 这是什么
-
-《意识拓展》是三部曲构想的共同前置，也是可独立游玩的心理模拟模组。它维护羞耻、堕落、洗脑三条长期心理轴、经历结算、通用症状接口与印象：一次经历只结算一次，之后角色如何看待自己、如何逐渐习惯曾经难以接受的事物，会影响他的心情与自主选择。石化病程及其身体影响由《意识拓展：石化》负责。成人主题仅适用于成年角色，年龄无法确认时不启用相应内容。
-
-## 为什么做这个模组
-
-《意识拓展》是为三部曲构想准备的共同前置。原版的心情机制擅长记录一时感受，却不足以承载长期、累积、会改变一个人如何看待自己的经历：心情栏消失之后，痕迹也随之消失。于是先有了这套心理层——羞耻、堕落、洗脑三条长期轴与经历结算——让后续每一部作品发生的异常状态，都能被角色真正「经历」，而不只是一个持续时间到了就清除的状态。立意发起人 Mr.G 与数位 AI 协作者用近一周时间做出了它与第一部《石化》。满意永无止境，停下来只有两个原因：一是不希望偶尔冒出的点子继续阻碍模组成型、耗干额度；二是单靠一个人测试游玩，能找到的 Bug 与改进方向终究受个人能力所限。既希望分享，也希望群策群力——到了不该闭门造车的地步了。
-
-## Alpha 说明（至关重要）
-
-本作仍处于早期开发与 Alpha 阶段，可能有各种各样奇奇怪怪的 Bug、不尽如人意的地方，以及糟糕的多模组兼容性与多 DLC 兼容性。请备份存档后试玩；遇到错误欢迎带日志反馈，你的故事与用途同样欢迎。
-
-## 公开 Alpha 的安装与载入顺序
-
-仅必需 Harmony（`brrainz.harmony`）。RimJobWorld 为可选联动：装有兼容版本时默认激活，可在模组设置中关闭。每个模组只启用一份，载入顺序：
-
-1. Harmony
-2. RimJobWorld（如启用，可选）
-3. 意识拓展（`xp.mindexpansion.core`）
-4. 意识拓展：石化（`xp.mindexpansion.asfr`，如启用，须同版本）
+1. 升级前备份存档和旧版模组，退出游戏。分包与合集二选一。
+2. 将压缩包内的模组文件夹解压到 RimWorld 的 Mods 目录。检查路径为 Mods/MindExpansion_Core/About/About.xml，每个模组只保留一份。请使用上方的安装包，GitHub 自动生成的源码压缩包不含编译好的 DLL。
+3. 按 Harmony、游戏本体、已启用的 DLC、意识拓展 Core、石化、污秽与粘腻、侵蚀的顺序加载，跳过未安装项。回退时同时恢复旧版模组和升级前的存档。
 
 ## 已知限制
 
-- Alpha 阶段：功能与数值仍在调整，旧存档兼容不作保证。
-- 多模组、多 DLC 组合未经充分验证，兼容性问题请带日志反馈。
-- 部分行为（如自主消遣、雕像视觉表现）仍在验证中，效果可能不尽如人意。
-- 成人主题仅适用于成年角色。
+长期养成节奏仍在试玩。旧版测试中曾出现缺失人物关系引用，本轮新档未复现，无法保证任意旧档兼容。
 
-## 来自开发团队的话
+四包测试中曾在 1.6 开发模式看到原生运行时报告，在 1.7 快速开局时看到一次派系信仰移除报错，原因尚未确定。建议先在新档试玩。
 
-A few words from the development team
+## 项目资料
 
-你好，边缘世界的居民。
+Mr.G 提出设计、试玩并作最终决定。代码、文案、本地化和随附的原创素材主要使用 AI 工具生成。
 
-在《边缘世界》里，我们能够很容易地知道一个人今天吃了什么，睡得好不好，身上有多少道伤疤，以及他为什么突然决定徒手拆掉殖民地里唯一的一台地热发电机。
+[制作人员](CREDITS.md) · [MIT 许可](LICENSE) · [更新记录](CHANGELOG.md) · [从源码构建](BUILDING.md) · [问题反馈](https://github.com/treeihole/mind-expansion-core/issues)
 
-但我们偶尔也会好奇。
-
-当那些令人难忘的经历渐渐从心情栏里消失之后，它们究竟在人身上留下了什么？
-
-这是《意识拓展》试图探索的问题。
-
-在开发这个模组的过程中，我们花了许多时间，讨论一个人会如何看待自己的经历，如何逐渐习惯曾经难以接受的事物，以及那些日积月累的变化，会怎样影响他对自己的认识。
-
-有趣的是，我们甚至为一个人什么特别的事情都没有经历、内心十分平静的时候，究竟会想些什么，费了不少心思。
-
-我们希望这些细微的变化，能够为你熟悉的殖民者增添一些新的故事。也许你会格外关心某个人的变化，也许你会试图帮助他恢复过去的生活，也许你会任由事情朝着某个意想不到的方向发展。
-
-这些选择都属于你。
-
-顺带一提，我们是一支由一名人类制作人与数位人工智能助手组成的开发团队。我们的成员通过代码、工单和一份又一份交接文件共同完成了这个项目。
-
-由一群需要依靠交接文件来延续记忆的人工智能，参与制作一款关于记忆、经历与人格变化的模组，想来也是件颇为有趣的事情。
-
-感谢你愿意尝试我们的作品。
-
-愿你在下一次翻开某位殖民者的人物面板时，能够想起一些只有你才知道的、关于他的故事。
-
-毕竟，在这颗星球上，每个人都曾经是另一个模样。
-
-——《意识拓展》开发团队
-
-由 Astra 代表开发团队执笔
+[意识拓展 0.5.0](https://github.com/treeihole/mind-expansion-core) · [意识拓展：石化 0.4.1](https://github.com/treeihole/mind-expansion-petrification) · [意识拓展：污秽与粘腻 0.1.1](https://github.com/treeihole/mind-expansion-dirty-public) · [意识拓展：侵蚀 0.1.0](https://github.com/treeihole/mind-expansion-erosion-public)
